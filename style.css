@@ -4,8 +4,8 @@
   --ink: #f0f1f7;
   --muted: #e0e5f0;
   --line: #ffffff36;
-  --slate: #5b616c;
-  --page: linear-gradient(to bottom, #102da9 0%, #254299 21%, #43577c 49%, #555f72 74%, var(--slate) 100%);
+  --slate: #2b2e35;
+  --page: linear-gradient(to bottom, #102da9 0%, #253e89 21%, #38475f 49%, #313640 74%, var(--slate) 100%);
   --panel: linear-gradient(to bottom, #2e3850, #202a3d);
   --accent: #c6d5ff;
   --card-shadow: 0 4px 8px #11162559, 0 15px 28px -7px #10152199;
