@@ -138,6 +138,42 @@ nav a[aria-current]::after { content: ""; position: absolute; bottom: .18rem; wi
 .entry-media { grid-area: 1 / 2 / 5 / 3; align-self: center; }
 .entry-media img { width: 100%; height: auto; border-radius: .45rem; }
 .entry-media figcaption { margin-top: .7rem; font-size: .88rem; color: var(--muted); }
+
+.holo-intro { grid-template-columns: minmax(0, .82fr) minmax(0, 1.18fr); }
+.holo-heading { display: flex; align-items: center; gap: .8rem; }
+.holo-heading img { width: clamp(2.8rem, 5vw, 4.25rem); height: auto; border-radius: .5rem; }
+.holo-intro .intro-text > small { display: block; margin: 1.2rem 0 .3rem; color: var(--accent); font: .9rem/1.5 var(--mono); }
+.holo-cover a, .gallery-shot a, .entry-media a { display: block; border-radius: .5rem; }
+.holo-cover img, .gallery-shot img, .door-photo img { width: 100%; height: auto; }
+.holo-cover img, .gallery-shot img { border-radius: .5rem; border: 1px solid var(--surface-edge); }
+.holo-cover figcaption { margin: .55rem .1rem 0; color: var(--muted); font-size: .94rem; }
+.door-comparison {
+  position: relative; display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, .8fr);
+  align-items: center; min-width: 0; padding: 0; margin: 0;
+  background: var(--surface); border: 1px solid var(--surface-edge); border-radius: .75rem;
+}
+.holo-sr { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.door-photo { align-self: stretch; display: grid; align-content: center; background: var(--night); overflow: hidden; border-radius: .7rem 0 0 .7rem; }
+.door-photo .open-door, #door-off:checked ~ .door-photo .hidden-door { display: none; }
+#door-off:checked ~ .door-photo .open-door { display: block; }
+.door-copy { padding: clamp(1.3rem, 3vw, 3rem); }
+.door-copy h3 { font-size: clamp(1.65rem, 3.2vw, 2.6rem); }
+.door-copy p, .gallery-shot p { margin-top: .65rem; color: var(--muted); }
+.door-switch { display: inline-flex; margin-top: 1.25rem; gap: .15rem; padding: .15rem; border-radius: .5rem; border: 1px solid var(--surface-edge); }
+.door-switch label { display: grid; place-items: center; min-height: 2.75rem; padding: .3rem .85rem; border-radius: .32rem; color: var(--muted); font-weight: 650; cursor: pointer; }
+#door-on:checked ~ .door-copy [for="door-on"], #door-off:checked ~ .door-copy [for="door-off"] { background: var(--accent); color: #132543; }
+#door-on:focus-visible ~ .door-copy [for="door-on"], #door-off:focus-visible ~ .door-copy [for="door-off"] { outline: 2px solid white; outline-offset: 3px; }
+.shot-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr)); gap: 2.2rem 1.4rem; margin-top: 2.25rem; }
+.gallery-shot { min-width: 0; }
+.gallery-shot a, .holo-cover a, .entry-media a { cursor: zoom-in; }
+.gallery-shot figcaption { padding: .95rem .1rem 0; }
+.gallery-shot h3 { font-size: clamp(1.25rem, 1.7vw, 1.55rem); }
+.gallery-shot p { margin-top: .4rem; font-size: 1rem; }
+@media (max-width: 48rem) {
+  .intro.holo-intro, .door-comparison { grid-template-columns: 1fr; }
+  .intro.holo-intro { gap: 1.3rem; }
+  .door-photo { border-radius: .7rem .7rem 0 0; }
+}
 .rows { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 1rem; padding-top: clamp(1.75rem, 4vw, 3rem); }
 .row { display: flex; flex-direction: column; align-items: flex-start; padding: clamp(1.35rem, 2.9vw, 2.2rem); }
 .row-icon { display: grid; place-items: center; width: 2.5rem; height: 2.5rem; margin-bottom: 1.15rem; border-radius: .55rem; color: var(--accent); background: rgb(143 146 163 / 17%); }

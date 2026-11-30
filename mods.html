@@ -5,13 +5,13 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#252834">
   <link rel="canonical" href="https://amazingemt.dev/mods.html">
-  <meta name="description" content="Explore HoloTech, AmazingEMT’s hologram mod for Minecraft Java, and see the Holographic Crafting Table in action.">
+  <meta name="description" content="Explore HoloTech, AmazingEMT’s hologram mod for Minecraft Java, and see its scanner, projector, camouflage, and floating recipe book in-game.">
   <title>HoloTech · Mods · AmazingEMT</title>
   <link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48">
   <link rel="icon" href="images/profile-icon.png" type="image/png" sizes="64x64">
   <link rel="preload" href="fonts/bricolage-latin.woff2" as="font" type="font/woff2" crossorigin>
   <script src="motion.js?v=studio-1" defer></script>
-  <link rel="stylesheet" href="style.css?v=slate-4">
+  <link rel="stylesheet" href="style.css?v=holotech-gallery-1">
 </head>
 <body class="page-mods">
   <a class="skip" href="#main">Skip to content</a>
@@ -32,13 +32,68 @@
     </div>
   </header>
   <main class="wrap" id="main">
-      <header class="intro intro-with-model">
+      <header class="intro holo-intro">
         <div class="intro-text">
-          <h1>HoloTech</h1>
-          <p>Scan a wall, save it to a Data Chip, and project it across a doorway you can still walk through. The same projector can display a miniature 3D map or a live view of your inventory.<br><small>Minecraft Java 1.21.1 · NeoForge</small></p>
+          <div class="holo-heading"><img src="images/holotech-icon.webp" width="64" height="64" alt=""><h1>HoloTech</h1></div>
+          <p>Sample a brick with the handheld scanner and disguise a working door. Back at your base, use a projector pad to display a miniature 3D map or a live view of your inventory.</p>
+          <small>Minecraft Java 1.21.1 · NeoForge</small>
+          <a class="link" href="#gallery">Explore the gallery</a>
         </div>
-        <img class="intro-model" src="images/holotech-icon.webp" width="400" height="400" alt="HoloTech’s blue crafting table hologram">
+        <figure class="holo-cover">
+          <a href="images/holotech/projector.webp" aria-label="Open full-size image of the Holo Projector"><img src="images/holotech/projector.webp" width="1440" height="900" alt="A blue crafting table hologram floats above a circular projector pad in a Minecraft workshop." fetchpriority="high"></a>
+          <figcaption>A crafting table scan on the Holo Projector.</figcaption>
+        </figure>
       </header>
+      <section class="section holo-gallery" aria-labelledby="gallery">
+        <h2 id="gallery">In-game gallery</h2>
+        <fieldset class="door-comparison" aria-describedby="door-description">
+          <legend class="holo-sr">Compare the entrance with camouflage on or off</legend>
+          <input class="holo-sr" type="radio" id="door-on" name="door" checked><input class="holo-sr" type="radio" id="door-off" name="door">
+          <div class="door-photo">
+            <img class="hidden-door" src="images/holotech/door-hidden.webp" width="800" height="480" alt="Two lanterns light a stone-brick workshop wall. The entrance is hidden between them." loading="lazy">
+            <img class="open-door" src="images/holotech/door-revealed.webp" width="800" height="480" alt="With camouflage off, an oak door appears between the same two lanterns." loading="lazy">
+          </div>
+          <div class="door-copy">
+            <h3>A door behind the bricks</h3>
+            <p id="door-description">The Handheld Holo Scanner copied a brick beside this oak door. The disguise stays when you take the scanner away. Open the door and walk through, use a linked remote to reveal it, or sneak-use the scanner to erase it.</p>
+            <div class="door-switch"><label for="door-on">Camouflage on</label><label for="door-off">Off</label></div>
+          </div>
+        </fieldset>
+        <div class="shot-grid">
+          <figure class="gallery-shot">
+            <a href="images/holotech/handheld.webp"><img src="images/holotech/handheld.webp" width="800" height="480" alt="The handheld scanner held up in front of the disguised workshop door." loading="lazy" decoding="async"></a>
+            <figcaption><h3>The Handheld Holo Scanner</h3><p>Use it once on a wall and again on either half of a door. For a wider entrance, hold a recorded wall chip in your offhand and aim at the bottom-left corner.</p></figcaption>
+          </figure>
+          <figure class="gallery-shot">
+            <a href="images/holotech/scanner.webp" aria-label="Open full-size image of scanning a wall"><img src="images/holotech/scanner.webp" width="800" height="480" alt="The tripod scanner casts a blue grid over stone bricks beside a door." loading="lazy" decoding="async"></a>
+            <figcaption><h3>Scanning a wall</h3><p>Aim the tripod at the lower-left block of a wall and start the scan. Its blue grid marks the area being recorded. Use the remote to set a width and height of up to eight blocks each.</p></figcaption>
+          </figure>
+          <figure class="gallery-shot">
+            <a href="images/holotech/remote.webp" aria-label="Open full-size image of projector color controls"><img src="images/holotech/remote.webp" width="800" height="480" alt="The projector settings show eight color choices with Red selected." loading="lazy" decoding="async"></a>
+            <figcaption><h3>Projector color controls</h3><p>Right-click a pad with the Remote Controller, choose a color, then press Apply. Clear preserves the recorded colors with a faint shimmer. Each pad remembers its own setting.</p></figcaption>
+          </figure>
+          <figure class="gallery-shot">
+            <a href="images/holotech/portraits.webp" aria-label="Open full-size image of one player, two colors"><img src="images/holotech/portraits.webp" width="800" height="480" alt="Two pads project the same player in red and in the colors of their Minecraft skin." loading="lazy" decoding="async"></a>
+            <figcaption><h3>One player, two colors</h3><p>Record your character with the tripod. These two pads show the same player, one in red and the other in Clear with the original skin colors.</p></figcaption>
+          </figure>
+          <figure class="gallery-shot">
+            <a href="images/holotech/exhibits.webp" aria-label="Open full-size image of an exhibit on every pad"><img src="images/holotech/exhibits.webp" width="800" height="480" alt="Five projector pads display a purple sheep, a sign, an End Crystal, a blue flame, and a painting." loading="lazy" decoding="async"></a>
+            <figcaption><h3>An exhibit on every pad</h3><p>A sheep, a written sign, an End Crystal, soul fire, and a painting each have their own pad. The sign keeps its lettering and the flame still flickers.</p><a class="link" href="images/holotech/flames-and-crystal.webp">See the flames and crystal up close</a></figcaption>
+          </figure>
+          <figure class="gallery-shot">
+            <a href="images/holotech/small-exhibits.webp"><img src="images/holotech/small-exhibits.webp" width="800" height="480" alt="Three pads display a lantern, standing torch, and blue candle." loading="lazy" decoding="async"></a>
+            <figcaption><h3>Small objects in 3D</h3><p>Look closely and you can see the lantern handle and the candlewick. A lantern recorded as an item appears at the same size as one scanned in the world.</p></figcaption>
+          </figure>
+          <figure class="gallery-shot">
+            <a href="images/holotech/chunk.webp" aria-label="Open full-size image of a chunk in miniature"><img src="images/holotech/chunk.webp" width="800" height="480" alt="A raised patch of grass and dirt appears above a pad as a miniature slice of terrain." loading="lazy" decoding="async"></a>
+            <figcaption><h3>A chunk in miniature</h3><p>Use a filled map on a pad while standing in an explored part of the map. The projection shows the chunk beneath your feet, including a cutaway of the layers below the surface.</p></figcaption>
+          </figure>
+          <figure class="gallery-shot">
+            <a href="images/holotech/inventory.webp" aria-label="Open full-size image of a live inventory"><img src="images/holotech/inventory.webp" width="800" height="480" alt="The floating inventory shows a helmet, torches, and apples split into two stacks of five." loading="lazy" decoding="async"></a>
+            <figcaption><h3>A live inventory</h3><p>Scan your inventory and load it onto a pad you own. Move or split a stack while you’re online and the floating slots update for everyone nearby to see.</p></figcaption>
+          </figure>
+        </div>
+      </section>
       <section class="section" aria-labelledby="devlog">
         <h2 id="devlog"><svg class="icon" aria-hidden="true" focusable="false"><use href="icons.svg#book"></use></svg>Development notes</h2>
         <article class="note entry" id="holographic-crafting">
@@ -47,7 +102,7 @@
             <h3>Four planks and a hologram</h3>
           </div>
           <p>Right-click the workbench and a blue crafting grid rises above it. Aim at four squares and right-click each with a plank. Then click the little crafting table on the right to take it. A friend standing beside you can add ingredients to the same grid.</p>
-          <figure class="entry-media"><img src="images/holotech-crafting-panel.webp" width="1440" height="900" alt="Four planks and their crafting table result appear on a floating blue screen above the steel workbench."><figcaption>Crafting on the holographic screen in my Minecraft test world.</figcaption></figure>
+          <figure class="entry-media"><a href="images/holotech/recipe-book.webp" aria-label="Open full-size image of the holographic recipe book"><img src="images/holotech/recipe-book.webp" width="800" height="480" alt="The vanilla recipe book floats to the left of the workbench’s blue crafting grid." loading="lazy"></a><figcaption>Right-click the green book on the hologram. Pick an unlocked recipe on the left to arrange the ingredients you have in the grid on the right.</figcaption></figure>
           <p>Right-click the workbench again to lower the screen. The last recipe stays on display, so someone walking into your workshop can see what you made and how the ingredients fit together.</p>
           <a class="link" href="support.html?v=slate-4#feature">Suggest a feature</a>
         </article>
