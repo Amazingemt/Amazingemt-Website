@@ -7,16 +7,16 @@
 
 :root {
   color-scheme: dark;
-  --canvas: #121e29;
-  --surface: #262b31;
-  --surface-hover: #2b3138;
-  --night: #162330;
-  --text: #f1f4f6;
-  --muted: #bdcbd5;
-  --line: #404b55;
-  --accent: #a7cde5;
-  --accent-muted: #95bbd4;
-  --grid-line: rgb(154 191 217 / 3.5%);
+  --canvas: #0e1d35;
+  --surface: #262b32;
+  --surface-hover: #2b313a;
+  --night: #12223c;
+  --text: #f1f4f7;
+  --muted: #bfcadb;
+  --line: #404a5c;
+  --accent: #aec9f8;
+  --accent-muted: #98b7ee;
+  --grid-line: rgb(159 187 236 / 3.5%);
   --display: "Bricolage Grotesque", "Segoe UI", sans-serif;
   --mono: ui-monospace, Consolas, monospace;
   --gutter: clamp(1.15rem, 5vw, 5rem);
@@ -35,8 +35,8 @@ body {
   background-image:
     linear-gradient(to right, var(--grid-line) 1px, transparent 1px),
     linear-gradient(to bottom, var(--grid-line) 1px, transparent 1px),
-    radial-gradient(ellipse at 76% 10%, rgb(89 138 173 / 12%), transparent 55%),
-    linear-gradient(to bottom, #1b2a37, var(--canvas));
+    radial-gradient(ellipse at 76% 10%, rgb(78 131 224 / 12%), transparent 55%),
+    linear-gradient(to bottom, #182844, var(--canvas));
   background-size: 32px 32px, 32px 32px, 100% 100%, 100% 100%;
 }
 main { flex: 1; }
@@ -60,7 +60,7 @@ a:focus-visible { outline: 3px solid var(--accent-muted); outline-offset: 4px; b
 .wordmark, .github-shortcut, .footer-brand { display: inline-flex; align-items: center; gap: .65rem; justify-self: start; color: var(--text); }
 .wordmark { font-size: 1.27rem; font-weight: 720; letter-spacing: -.055em; }
 .wordmark strong { color: var(--accent); font-weight: inherit; }
-.avatar { width: 2.45rem; height: 2.45rem; border-radius: .65rem; border: 1px solid #627480; }
+.avatar { width: 2.45rem; height: 2.45rem; border-radius: .65rem; border: 1px solid #64728c; }
 nav { display: flex; align-items: center; gap: .15rem; }
 nav a { position: relative; display: grid; place-items: center; color: var(--muted); min-height: 2.75rem; padding: .25rem .9rem; border-radius: .45rem; font-weight: 560; font-size: .98rem; }
 nav a[aria-current] { color: var(--text); }
@@ -95,19 +95,19 @@ nav a[aria-current]::after { content: ""; position: absolute; bottom: .18rem; wi
 .hero-copy p { max-width: 39ch; }
 .hero-actions { display: flex; align-items: center; gap: .7rem; flex-wrap: wrap; margin-top: 1.7rem; }
 .button { display: inline-flex; align-items: center; justify-content: center; gap: .55rem; min-height: 2.8rem; padding: .55rem 1.12rem; border-radius: .44rem; border: 1px solid transparent; font-weight: 650; font-size: .98rem; }
-.primary { background: var(--accent); color: #152735; }
-.secondary { color: var(--text); border-color: #5a6e7b; background: var(--night); }
+.primary { background: var(--accent); color: #132543; }
+.secondary { color: var(--text); border-color: #5b6c89; background: var(--night); }
 
 .section { padding-top: clamp(2.5rem, 4vw, 4rem); }
 .section > h2 { display: flex; align-items: center; gap: .68rem; margin-bottom: 1.35rem; font-size: clamp(1.7rem, 3.2vw, 2.35rem); }
 .section > h2 .icon { width: .78em; height: .78em; color: var(--accent); }
 .section > h2::after { content: ""; flex: 1; height: 1px; margin-left: .6rem; background: var(--line); }
 .note, .row { background: var(--surface); border: 1px solid var(--line); border-radius: .78rem; }
-.note { box-shadow: 0 .9rem 1.7rem -.95rem #09101885; }
+.note { box-shadow: 0 .9rem 1.7rem -.95rem #080f1d85; }
 .feature { display: grid; grid-template-columns: 1fr 1fr; overflow: hidden; }
-.feature-photo { position: relative; min-width: 0; background: #16202a; }
+.feature-photo { position: relative; min-width: 0; background: #151f31; }
 .feature-photo > img { width: 100%; height: 100%; object-fit: cover; }
-.model-detail { position: absolute; right: 1rem; bottom: 1rem; padding: .55rem; width: clamp(4.1rem, 7.5vw, 6.4rem); aspect-ratio: 1.16; display: grid; place-items: center; border: 1px solid #576875; border-radius: .5rem; background: #262d33; box-shadow: 0 .25rem .65rem #0a141b70; }
+.model-detail { position: absolute; right: 1rem; bottom: 1rem; padding: .55rem; width: clamp(4.1rem, 7.5vw, 6.4rem); aspect-ratio: 1.16; display: grid; place-items: center; border: 1px solid #586680; border-radius: .5rem; background: #262c38; box-shadow: 0 .25rem .65rem #09132370; }
 .model-detail img { width: 100%; height: auto; }
 .note-copy { padding: clamp(1.5rem, 3.4vw, 3.15rem); align-self: center; }
 .note time { display: flex; align-items: center; gap: .6rem; margin-bottom: .75rem; font: .86rem/1.4 var(--mono); color: var(--accent-muted); }
@@ -115,7 +115,7 @@ nav a[aria-current]::after { content: ""; position: absolute; bottom: .18rem; wi
 .note h3 a { color: inherit; text-decoration: none; }
 .note p, .row p { color: var(--muted); }
 .note-copy p { margin: .85rem 0 1.05rem; max-width: 46ch; }
-.link { display: inline-flex; align-items: center; min-height: 2.75rem; font-weight: 650; text-decoration-color: #698da5; text-decoration-thickness: 1px; }
+.link { display: inline-flex; align-items: center; min-height: 2.75rem; font-weight: 650; text-decoration-color: #7089b5; text-decoration-thickness: 1px; }
 
 .intro { display: grid; grid-template-columns: 1fr 1.05fr; gap: clamp(1.5rem, 5vw, 5rem); align-items: center; padding-block: clamp(3rem, 6vw, 5.5rem); border-bottom: 1px solid var(--line); }
 .intro h1 { font-size: clamp(3rem, 6vw, 5rem); }
@@ -123,7 +123,7 @@ nav a[aria-current]::after { content: ""; position: absolute; bottom: .18rem; wi
 .intro-with-model { grid-template-columns: minmax(0, 1fr) auto; }
 .intro-text p { margin-top: 1rem; }
 .intro-model { width: clamp(7.5rem, 16vw, 13rem); height: auto; margin-right: clamp(0rem, 4vw, 4rem); }
-.about-portrait { width: clamp(7.5rem, 14vw, 11.5rem); height: auto; border: 1px solid #637581; border-radius: .85rem; transform: rotate(2deg); margin-right: clamp(0rem, 3vw, 3rem); }
+.about-portrait { width: clamp(7.5rem, 14vw, 11.5rem); height: auto; border: 1px solid #65738d; border-radius: .85rem; transform: rotate(2deg); margin-right: clamp(0rem, 3vw, 3rem); }
 .entry { padding: clamp(1.5rem, 4vw, 3.3rem); display: grid; grid-template-columns: 1fr 1.15fr; column-gap: clamp(1.5rem, 4vw, 3.5rem); align-items: start; }
 .entry-head, .entry > p, .entry > .link { grid-column: 1; }
 .entry > p { margin-top: 1rem; }
@@ -133,7 +133,7 @@ nav a[aria-current]::after { content: ""; position: absolute; bottom: .18rem; wi
 .entry-media figcaption { margin-top: .7rem; font-size: .88rem; color: var(--muted); }
 .rows { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 1rem; padding-top: clamp(1.75rem, 4vw, 3rem); }
 .row { display: flex; flex-direction: column; align-items: flex-start; padding: clamp(1.35rem, 2.9vw, 2.2rem); }
-.row-icon { display: grid; place-items: center; width: 2.5rem; height: 2.5rem; margin-bottom: 1.15rem; border-radius: .55rem; color: var(--accent); background: #303d48; }
+.row-icon { display: grid; place-items: center; width: 2.5rem; height: 2.5rem; margin-bottom: 1.15rem; border-radius: .55rem; color: var(--accent); background: #303c50; }
 .row-icon .icon { width: 1.3rem; height: 1.3rem; }
 .row h2 { font-size: clamp(1.4rem, 2.4vw, 1.8rem); }
 .row p { margin: .52rem 0 .75rem; max-width: 50ch; }
@@ -153,12 +153,12 @@ nav a[aria-current]::after { content: ""; position: absolute; bottom: .18rem; wi
 .footer-links a { font-size: .95rem; color: var(--muted); }
 
 @media (hover: hover) {
-  nav a:hover { background: #273745; color: var(--text); }
+  nav a:hover { background: #263650; color: var(--text); }
   .github-shortcut:hover, .footer-links a:hover { color: var(--accent); }
-  .primary:hover { background: #bbdcee; }
-  .secondary:hover { background: #2b3c49; }
-  .link:hover, .note h3 a:hover { color: #cde6f6; text-decoration: underline; }
-  .feature:hover, .row:hover { border-color: #5b6d7a; background: var(--surface-hover); }
+  .primary:hover { background: #c6d8f8; }
+  .secondary:hover { background: #2b3a55; }
+  .link:hover, .note h3 a:hover { color: #d5e3fc; text-decoration: underline; }
+  .feature:hover, .row:hover { border-color: #5c6b86; background: var(--surface-hover); }
 }
 @media (hover: hover) and (prefers-reduced-motion: no-preference) {
   .button, .row, .feature, nav a, .link, .github-shortcut, .footer-links a { transition: transform 180ms ease-out, background-color 180ms ease-out, border-color 180ms ease-out, color 180ms ease-out; }
