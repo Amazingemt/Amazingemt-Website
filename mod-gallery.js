@@ -10,11 +10,7 @@ const groups = {
 for (const note of document.querySelectorAll('.dev-note')) {
   const group = note.id === 'holographic-crafting' ? groups.holo : groups.tideborn;
   for (const figure of note.querySelectorAll('.entry-media')) {
-    const slide = figure.cloneNode(true);
-    const title = document.createElement('h3');
-    title.textContent = note.querySelector('summary').textContent;
-    slide.querySelector('figcaption').prepend(title);
-    group.push(slide);
+    group.push(figure.cloneNode(true));
   }
 }
 gallery.querySelector('.shot-grid').remove();
