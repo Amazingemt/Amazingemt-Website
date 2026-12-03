@@ -5,14 +5,14 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#252834">
   <link rel="canonical" href="https://amazingemt.dev/mods.html">
-  <meta name="description" content="Explore HoloTech’s in-game holograms and follow development of Tideborn Origins, AmazingEMT’s fantasy RPG mod for Minecraft Java.">
+  <meta name="description" content="Explore Tideborn Origins and Holo Craft, two Minecraft Java mods by AmazingEMT.">
   <title>Minecraft mods · AmazingEMT</title>
   <link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48">
   <link rel="icon" href="images/profile-icon.png" type="image/png" sizes="64x64">
   <link rel="preload" href="fonts/bricolage-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <script src="mod-gallery.js?v=feature-titles" defer></script>
+  <script src="mod-links.js" defer></script>
   <script src="motion.js?v=studio-1" defer></script>
-  <link rel="stylesheet" href="style.css?v=texture-rework">
+  <link rel="stylesheet" href="style.css?v=mod-pages">
 </head>
 <body class="page-mods">
   <a class="skip" href="#main">Skip to content</a>
@@ -33,356 +33,40 @@
     </div>
   </header>
   <main class="wrap" id="main">
-      <header class="intro holo-intro">
-        <div class="intro-text">
-          <div class="holo-heading"><img src="images/holotech-icon.webp" width="64" height="64" alt=""><h1>HoloTech</h1></div>
-          <p>Sample a brick with the handheld scanner and disguise a working door. Back at your base, use a projector pad to display a miniature 3D map or a live view of your inventory.</p>
-          <small>Minecraft Java 1.21.1 · NeoForge</small>
-          <a class="link" href="#gallery">Explore the gallery</a>
-          <a class="link" href="#roadmap">See the roadmaps</a>
-        </div>
-        <figure class="holo-cover">
-          <a href="images/holotech/projector.webp" aria-label="Open full-size image of the Holo Projector"><img src="images/holotech/projector.webp" width="1440" height="900" alt="A blue crafting table hologram floats above a circular projector pad in a Minecraft workshop." fetchpriority="high"></a>
-          <figcaption>A crafting table scan on the Holo Projector.</figcaption>
-        </figure>
-      </header>
-      <section class="section" aria-labelledby="roadmap">
-        <h2 id="roadmap">Mod roadmaps</h2>
-        <div class="roadmap-overview" role="group" aria-label="Milestone totals across both mods">
-          <div class="roadmap-bar" aria-hidden="true">
-            <span class="bar-added" style="flex: 9"></span>
-            <span class="bar-active" style="flex: 1"></span>
-            <span class="bar-ideas" style="flex: 3"></span>
+    <header class="mod-directory-heading">
+      <h1>Minecraft mods</h1>
+      <p>Minecraft Java 1.21.1 · NeoForge</p>
+    </header>
+    <div class="mod-directory">
+      <article class="mod-card">
+        <a class="mod-card-link" href="tideborn-origins.html" aria-labelledby="tideborn-origins-title tideborn-origins-link">
+          <div class="mod-triptych">
+            <img src="images/tideborn-lair.webp" alt="A Minotaur in its lantern-lit lair">
+            <img src="images/tideborn-glen-herd.webp" alt="Unicorns with colorful manes">
+            <img src="images/tideborn-creator.webp" alt="Character customization journal">
           </div>
-          <ul class="roadmap-legend">
-            <li><i class="bar-added" aria-hidden="true"></i>9 added</li>
-            <li><i class="bar-active" aria-hidden="true"></i>1 in development</li>
-            <li><i class="bar-ideas" aria-hidden="true"></i>3 ideas</li>
-          </ul>
-        </div>
-        <div class="mod-roadmaps">
-          <article class="mod-roadmap" aria-labelledby="holo-roadmap">
-            <h3 id="holo-roadmap">Holo Craft</h3>
-            <ol class="roadmap-track">
-              <li class="roadmap-stop roadmap-stop--added">
-                <details open>
-                  <summary><span class="roadmap-status">Added</span><strong>Handheld camouflage</strong></summary>
-                  <p>Scan a wall and hide a working door. Reveal it with a linked remote.</p>
-                </details>
-              </li>
-              <li class="roadmap-stop roadmap-stop--added">
-                <details>
-                  <summary><span class="roadmap-status">Added</span><strong>Projector displays</strong></summary>
-                  <p>Show 3D chunk maps, live inventory, and crafting holograms.</p>
-                </details>
-              </li>
-              <li class="roadmap-stop roadmap-stop--added">
-                <details>
-                  <summary><span class="roadmap-status">Added</span><strong>World Cube</strong></summary>
-                  <p>Project a cube-shaped Earth from the Holo Pad.</p>
-                </details>
-              </li>
-              <li class="roadmap-stop roadmap-stop--ideas">
-                <details>
-                  <summary><span class="roadmap-status">Ideas</span><strong>Projector upgrades</strong></summary>
-                  <p>Explore whole-structure holograms, placement previews, named Data Chips, and saved projector scenes.</p>
-                </details>
-              </li>
-            </ol>
-          </article>
-          <article class="mod-roadmap" aria-labelledby="tideborn-roadmap">
-            <h3 id="tideborn-roadmap">Tideborn Origins</h3>
-            <ol class="roadmap-track">
-              <li class="roadmap-stop roadmap-stop--added">
-                <details open>
-                  <summary><span class="roadmap-status">Added</span><strong>Character creation</strong></summary>
-                  <p>Create a character and choose a race, class, and subclass.</p>
-                </details>
-              </li>
-              <li class="roadmap-stop roadmap-stop--added">
-                <details>
-                  <summary><span class="roadmap-status">Added</span><strong>Journal, skills, HUD, and coins</strong></summary>
-                  <p>The quest journal, skills UI, new HUD, and coins are in.</p>
-                </details>
-              </li>
-              <li class="roadmap-stop roadmap-stop--added">
-                <details>
-                  <summary><span class="roadmap-status">Added</span><strong>Unicorns and Centaurs</strong></summary>
-                  <p>Unicorns and the playable Centaur race are in.</p>
-                </details>
-              </li>
-              <li class="roadmap-stop roadmap-stop--added">
-                <details>
-                  <summary><span class="roadmap-status">Added</span><strong>Lair of the Beast</strong></summary>
-                  <p>Face the Minotaur, search chests for loot, and use lockpicking to open the keeper’s coffer. <a class="link" href="#tideborn-lair-of-the-beast">Explore the lair</a></p>
-                </details>
-              </li>
-              <li class="roadmap-stop roadmap-stop--added" id="tideborn-textures">
-                <details open>
-                  <summary><span class="roadmap-status">Added</span><strong>Texture Rework</strong></summary>
-                  <p>Six animal and Centaur coats, the three unicorn manes, the Minotaur and trophy, the horn, Ward Key, Lockpick, dagger, battle axe, tide-marked bricks, and plain and rope-bound ferry timbers have pixel art. The release also includes the 31 regional food and ingredient sprites from Hearth, five gems, and eight metal ingots.</p>
-                  <p>Craft bronze, brass, steel, rose gold, and Silversteel. Tin, zinc, and silver ingots can turn up in a Wayfarer coffer. The three lore books have been retired. <a class="link" href="#texture-rework">See the textures and recipes</a></p>
-                </details>
-              </li>
-              <li class="roadmap-stop roadmap-stop--added" id="tideborn-materials">
-                <details open>
-                  <summary><span class="roadmap-status">Added</span><strong>Regional ores and gems</strong></summary>
-                  <p>Seven deposits now generate in the Overworld. Mine tin, zinc, and silver for the alloy recipes. Look for ruby in badlands, sapphire in snowy mountains, amber under woodlands, and opal in lush caves. <a class="link" href="#regional-minerals">See the mining guide</a></p>
-                  <p>White Cloudstone and volcanic Ash Rock are building blocks in Creative. Aquamarine veins will come with Atlantis, Emberite veins with Ashland Isle, and Druinzite veins with the Dwarven Druins. You can already inspect all three ores in the Tideborn Origins Creative tab. Jewelry and forged equipment are planned uses for these materials.</p>
-                </details>
-              </li>
-              <li class="roadmap-stop roadmap-stop--active">
-                <details open id="tideborn-smithing-and-trade">
-                  <summary><span class="roadmap-status">In development</span><strong>Smithing and trade</strong></summary>
-                  <p>Any character could train Smithing at the forge. Godsteel would be the hardest metal to work. Only a smith at the highest rank could craft with it.</p>
-                  <p>Blacksmith is already an Earlier Life choice in character creation. The planned work also includes reworked weapons and bartering with merchants.</p>
-                </details>
-              </li>
-              <li class="roadmap-stop roadmap-stop--ideas">
-                <details id="tideborn-wagon-roads" open>
-                  <summary><span class="roadmap-status">Ideas</span><strong>Wagon roads and city travel</strong></summary>
-                  <p>Wagon roads could connect cities, with smaller paths branching toward villages. Wooden signs at forks would point the way, and lantern posts would mark the stops after dark.</p>
-                  <p>At a city stop, you could choose a destination, pay the driver in Ferry Crowns, and climb into the back for the ride. NPC travelers could board wagons and carts too. You could hire a ride home from the stop in the next city.</p>
-                </details>
-              </li>
-              <li class="roadmap-stop roadmap-stop--ideas">
-                <details id="tideborn-merfolk">
-                  <summary><span class="roadmap-status">Ideas</span><strong>Merfolk and the swimming tail</strong></summary>
-                  <p>An Atlantean from Atlantis could choose a Merfolk form with a fish tail. A checkbox labeled “Use a tail while swimming” would let you swim with fins and regain your legs when you stop swimming, even if you’re still wading. You could walk straight out onto the shore.</p>
-                  <p>The leading idea puts that choice in Atlantean character creation. A fish-bodied Centaur and the option to change the checkbox later in settings are also under consideration.</p>
-                </details>
-              </li>
-            </ol>
-          </article>
-        </div>
-      </section>
-      <section class="section holo-gallery" aria-labelledby="gallery">
-        <h2 id="gallery">In-game gallery</h2>
-        <div class="gallery-controls" hidden>
-          <div class="gallery-mods" role="group" aria-label="Choose a mod">
-            <button type="button" data-mod="holo">Holo Craft</button>
-            <button type="button" data-mod="tideborn">Tideborn Origins</button>
+          <div class="mod-card-copy">
+            <h2 id="tideborn-origins-title">Tideborn Origins</h2>
+            <p>Choose an ancestry, track a unicorn herd, or pick the lock on a coffer in the Lair of the Beast.</p>
+            <span class="link" id="tideborn-origins-link">Explore Tideborn Origins</span>
           </div>
-          <div class="gallery-pager">
-            <select aria-label="Choose a screenshot"></select>
-            <button type="button" data-step="-1" aria-label="Previous screenshot">Previous</button>
-            <output aria-live="polite"></output>
-            <button type="button" data-step="1" aria-label="Next screenshot">Next</button>
+        </a>
+      </article>
+      <article class="mod-card">
+        <a class="mod-card-link" href="holo-craft.html" aria-labelledby="holo-craft-title holo-craft-link">
+          <div class="mod-triptych">
+            <img src="images/holotech/projector.webp" alt="A crafting table hologram above its projector">
+            <img src="images/holotech/scanner.webp" alt="The scanner casting a grid on a wall">
+            <img src="images/holotech/chunk.webp" alt="A chunk of terrain in miniature">
           </div>
-        </div>
-        <div class="gallery-stage"></div>
-        <fieldset class="door-comparison" aria-describedby="door-description">
-          <legend class="holo-sr">Compare the entrance with camouflage on or off</legend>
-          <input class="holo-sr" type="radio" id="door-on" name="door" checked><input class="holo-sr" type="radio" id="door-off" name="door">
-          <div class="door-photo">
-            <img class="hidden-door" src="images/holotech/door-hidden.webp" width="800" height="480" alt="Two lanterns light a stone-brick workshop wall. The entrance is hidden between them." loading="lazy">
-            <img class="open-door" src="images/holotech/door-revealed.webp" width="800" height="480" alt="With camouflage off, an oak door appears between the same two lanterns." loading="lazy">
+          <div class="mod-card-copy">
+            <h2 id="holo-craft-title">Holo Craft</h2>
+            <p>Hide a working door behind a scanned wall, or turn a chunk of your world into a tabletop hologram.</p>
+            <span class="link" id="holo-craft-link">Explore Holo Craft</span>
           </div>
-          <div class="door-copy">
-            <h3>A door behind the bricks</h3>
-            <p id="door-description">The Handheld Holo Scanner copied a brick beside this oak door. The disguise stays when you take the scanner away. Open the door and walk through, use a linked remote to reveal it, or sneak-use the scanner to erase it.</p>
-            <div class="door-switch"><label for="door-on">Camouflage on</label><label for="door-off">Off</label></div>
-          </div>
-        </fieldset>
-        <div class="shot-grid">
-          <figure class="gallery-shot">
-            <a href="images/holotech/handheld.webp"><img src="images/holotech/handheld.webp" width="800" height="480" alt="The handheld scanner held up in front of the disguised workshop door." loading="lazy" decoding="async"></a>
-            <figcaption><h3>The Handheld Holo Scanner</h3><p>Use it once on a wall and again on either half of a door. For a wider entrance, hold a recorded wall chip in your offhand and aim at the bottom-left corner.</p></figcaption>
-          </figure>
-          <figure class="gallery-shot">
-            <a href="images/holotech/scanner.webp" aria-label="Open full-size image of scanning a wall"><img src="images/holotech/scanner.webp" width="800" height="480" alt="The tripod scanner casts a blue grid over stone bricks beside a door." loading="lazy" decoding="async"></a>
-            <figcaption><h3>Scanning a wall</h3><p>Aim the tripod at the lower-left block of a wall and start the scan. Its blue grid marks the area being recorded. Use the remote to set a width and height of up to eight blocks each.</p></figcaption>
-          </figure>
-          <figure class="gallery-shot">
-            <a href="images/holotech/remote.webp" aria-label="Open full-size image of projector color controls"><img src="images/holotech/remote.webp" width="800" height="480" alt="The projector settings show eight color choices with Red selected." loading="lazy" decoding="async"></a>
-            <figcaption><h3>Projector color controls</h3><p>Right-click a pad with the Remote Controller, choose a color, then press Apply. Clear preserves the recorded colors with a faint shimmer. Each pad remembers its own setting.</p></figcaption>
-          </figure>
-          <figure class="gallery-shot">
-            <a href="images/holotech/portraits.webp" aria-label="Open full-size image of one player, two colors"><img src="images/holotech/portraits.webp" width="800" height="480" alt="Two pads project the same player in red and in the colors of their Minecraft skin." loading="lazy" decoding="async"></a>
-            <figcaption><h3>One player, two colors</h3><p>Record your character with the tripod. These two pads show the same player, one in red and the other in Clear with the original skin colors.</p></figcaption>
-          </figure>
-          <figure class="gallery-shot">
-            <a href="images/holotech/exhibits.webp" aria-label="Open full-size image of an exhibit on every pad"><img src="images/holotech/exhibits.webp" width="800" height="480" alt="Five projector pads display a purple sheep, a sign, an End Crystal, a blue flame, and a painting." loading="lazy" decoding="async"></a>
-            <figcaption><h3>An exhibit on every pad</h3><p>A sheep, a written sign, an End Crystal, soul fire, and a painting each have their own pad. The sign keeps its lettering and the flame still flickers.</p><a class="link" href="images/holotech/flames-and-crystal.webp">See the flames and crystal up close</a></figcaption>
-          </figure>
-          <figure class="gallery-shot">
-            <a href="images/holotech/small-exhibits.webp"><img src="images/holotech/small-exhibits.webp" width="800" height="480" alt="Three pads display a lantern, standing torch, and blue candle." loading="lazy" decoding="async"></a>
-            <figcaption><h3>Small objects in 3D</h3><p>Look closely and you can see the lantern handle and the candlewick. A lantern recorded as an item appears at the same size as one scanned in the world.</p></figcaption>
-          </figure>
-          <figure class="gallery-shot">
-            <a href="images/holotech/chunk.webp" aria-label="Open full-size image of a chunk in miniature"><img src="images/holotech/chunk.webp" width="800" height="480" alt="A raised patch of grass and dirt appears above a pad as a miniature slice of terrain." loading="lazy" decoding="async"></a>
-            <figcaption><h3>A chunk in miniature</h3><p>Use a filled map on a pad while standing in an explored part of the map. The projection shows the chunk beneath your feet, including a cutaway of the layers below the surface.</p></figcaption>
-          </figure>
-          <figure class="gallery-shot">
-            <a href="images/holotech/inventory.webp" aria-label="Open full-size image of a live inventory"><img src="images/holotech/inventory.webp" width="800" height="480" alt="The floating inventory shows a helmet, torches, and apples split into two stacks of five." loading="lazy" decoding="async"></a>
-            <figcaption><h3>A live inventory</h3><p>Scan your inventory and load it onto a pad you own. Move or split a stack while you’re online and the floating slots update for everyone nearby to see.</p></figcaption>
-          </figure>
-        </div>
-      </section>
-      <section class="section" aria-labelledby="devlog">
-        <h2 id="devlog"><svg class="icon" aria-hidden="true" focusable="false"><use href="icons.svg#book"></use></svg>Development notes</h2>
-        <details class="dev-note" id="regional-minerals"><summary>Regional minerals and where to mine them</summary><article class="note entry">
-          <div class="entry-head"><time datetime="2026-12-02">Dec 2, 2026</time><h3>Regional minerals</h3><small>Tideborn Origins 0.20.1 · Minecraft 1.21.1 · NeoForge</small></div>
-          <p>Explore fresh Overworld chunks to find the veins. On an existing save, travel beyond terrain you have already generated. These ranges give the heights where veins start.</p>
-          <ul><li>Tin · plains, rivers, and meadows · Y 12 to 56</li>
-            <li>Zinc · stony shores, windswept hills, and windswept gravelly hills · Y 8 to 72</li>
-            <li>Silver · taiga, snowy taiga, and old-growth pine taiga · Y −52 to −8</li>
-            <li>Ruby · badlands, wooded badlands, and eroded badlands · Y 0 to 48</li>
-            <li>Sapphire · frozen peaks, jagged peaks, and snowy slopes · Y 48 to 144</li>
-            <li>Amber · forest, birch forest, and old-growth birch forest · Y 24 to 64</li>
-            <li>Opal · lush caves · Y −44 to 24</li></ul>
-          <p>A stone pickaxe works for tin, zinc, and amber. Bring an iron pickaxe or better for the rest. Smelt raw metals in a furnace or blast furnace. Gem ores drop gems directly. Fortune increases potential yield and Silk Touch collects the ore block.</p>
-          <figure class="entry-media"><a href="images/tideborn-regional-minerals.webp"><img src="images/tideborn-regional-minerals.webp" alt="Regional ores and the two city stones, labeled in Minecraft." loading="lazy"></a><figcaption><h3>Mineral samples</h3>The Tideborn Origins Creative tab holds all five loose gems, eleven ingots, ten ore blocks, five raw metals, and both city stones. Druinzite has its gold-edged ingot and a matching ore sample for the future Druins.</figcaption></figure>
-          <figure class="entry-media"><a href="images/tideborn-druinzite.webp"><img src="images/tideborn-druinzite.webp" width="700" height="280" alt="Druinzite ore in the world, a raw green nugget cluster, and a green ingot edged in gold." loading="lazy"></a><figcaption><h3>Druinzite from the Creative tab</h3>Place a sample, mine it with an iron pickaxe and smelt the raw metal to see the finished ingot.</figcaption></figure>
-        </article></details>
-        <details class="dev-note" id="texture-rework"><summary>Texture Rework and animal coats</summary><article class="note entry">
-          <div class="entry-head">
-            <time datetime="2026-12-02">Dec 2, 2026</time>
-            <h3>Texture Rework</h3>
-            <small>Tideborn Origins 0.19.1 · Minecraft 1.21.1 · NeoForge</small>
-          </div>
-          <p>The chestnut horse and its Centaur share the same flank markings, and the reed serpent carries the same scales as its playable counterpart. The other pairs are unicorn, goat, elk, and donkey. Try the new Woodland Elk and Reed Serpent spawn eggs in the Tideborn Creative tab.</p>
-          <figure class="entry-media"><a href="images/tideborn-kindred.webp"><img src="images/tideborn-kindred.webp" width="1100" height="1340" alt="Six playable Centaur forms paired with their full animal models in Minecraft." loading="lazy"></a><figcaption><h3>Six coats, seen two ways</h3>Each animal shares its body and coat pattern with the Centaur above it.</figcaption></figure>
-          <p>Ferry timbers now come plain or rope-bound. Look for them beside the tide marks in newly generated Beast Lairs. The Ward Key, Lockpick (formerly Rune Pick), dagger, battle axe, unicorn horn, and Minotaur trophy have new item art. The three lore books have been set aside for now. Existing copies become ordinary books.</p>
-          <p>Look for ruby, sapphire, aquamarine, amber, and opal in Creative. The five gems stay separate from alloy crafting. The regional foods and ingredients keep their 31 code-drawn Hearth sprites.</p>
-          <figure class="entry-media"><a href="images/tideborn-materials.webp"><img src="images/tideborn-materials.webp" width="752" height="166" alt="Pixel art of ruby, sapphire, aquamarine, amber, opal, and the pink rose gold ingot." loading="lazy"></a><figcaption><h3>Gems and rose gold</h3>The pale opal has small flashes of color that you can see against its milky base.</figcaption></figure>
-          <p>Wayfarer coffers now carry a small parcel of tin, zinc, or silver. At a crafting table, combine two copper ingots and one tin for three bronze, or one copper and one zinc for two brass. One iron ingot and charcoal make steel. One gold and one copper make two rose gold. Combine one steel and one silver for two Silversteel.</p>
-          <figure class="entry-media"><a href="images/tideborn-alloys.webp"><img src="images/tideborn-alloys.webp" width="640" height="288" alt="Five alloy ingots and the three base metals, with pale folded lines across the Silversteel." loading="lazy"></a><figcaption><h3>Alloy ingots</h3>Silversteel has a folded silver seam. Brass is straw gold, bronze is copper-brown, and rose gold is pink.</figcaption></figure>
-        </article></details>
-        <details class="dev-note" id="trail-companions"><summary>Centaur sneaking and animal companions</summary><article class="note entry">
-          <div class="entry-head">
-            <time datetime="2026-12-02">Dec 2, 2026</time>
-            <h3>Centaur sneaking and animal companions</h3>
-            <small>Tideborn Origins 0.18.0 · Minecraft 1.21.1 · NeoForge</small>
-          </div>
-          <p>A Centaur can now befriend a wild horse or unicorn on foot. Approach an adult with an empty hand and right-click to build trust. Once it’s yours, right-click to ask it to follow, then again wherever you’d like it to wait. Your companion remembers the order when you return to the world.</p>
-          <p>Hold Sneak and all four legs fold back under your Centaur. The horse, unicorn, donkey, goat and elk each use their own hooves, including the split hooves on the goat and elk.</p>
-          <figure class="entry-media"><a href="images/tideborn-centaur-crouch.webp"><img src="images/tideborn-centaur-crouch.webp" width="1100" height="420" alt="Side views of a Horse Centaur standing and crouching, with a third view showing the folded legs." loading="lazy"></a><figcaption><h3>Centaur sneaking</h3>The same Horse Centaur standing, crouching from the side and crouching at an angle.</figcaption></figure>
-        </article></details>
-        <details class="dev-note" id="the-first-leap"><summary>Character background, quest journal, and Centaur jumps</summary><article class="note entry">
-          <div class="entry-head">
-            <time datetime="2026-12-02">Dec 2, 2026</time>
-            <h3>Character background, quest journal, and Centaur jumps</h3>
-            <small>Tideborn Origins 0.17.0 · Minecraft 1.21.1 · NeoForge</small>
-          </div>
-          <p>Choose ancestry and calling, finish your appearance, then fill in the standalone Character Profile. Signing it takes you straight into the world. When you open the journal again, Chronicle shows what you’ve done. Turn to Quests for your next objective or Stats for your totals.</p>
-          <figure class="entry-media"><a href="images/tideborn-first-profile.webp"><img src="images/tideborn-first-profile.webp" width="635" height="414" alt="The standalone Character Profile shows a name, personal story, upbringing and earlier life." loading="lazy"></a><figcaption><h3>Character background</h3>Your profile opens directly after the appearance editor.</figcaption></figure>
-          <figure class="entry-media"><a href="images/tideborn-field-journal.webp"><img src="images/tideborn-field-journal.webp" width="635" height="414" alt="The Beast Below shows objective progress, a reward of 48 ferry crowns and where to collect it." loading="lazy"></a><figcaption><h3>Quest journal objectives</h3>The left page lists commissions. The right page shows how to finish the one you’ve picked.</figcaption></figure>
-          <p>Horse and Unicorn Centaurs take shorter steps sideways and backward. Hold Jump on solid ground to fill the horse jump meter above your hotbar. Release near the peak for height, or hold Forward as you release to carry the leap across a gap. Their front legs tuck as they rise.</p>
-          <figure class="entry-media"><a href="images/tideborn-leap-meter.webp"><img src="images/tideborn-leap-meter.webp" width="400" height="83" alt="A nearly full blue horse jump meter above a Centaur player’s hotbar." loading="lazy"></a><figcaption><h3>Centaur jump meter</h3>The meter peaks briefly, then settles lower if you keep holding Jump.</figcaption></figure>
-        </article></details>
-        <details class="dev-note" id="quests-and-hoofbeats"><summary>Quest rewards and Centaur body types</summary><article class="note entry">
-          <div class="entry-head">
-            <time datetime="2026-12-02">Dec 2, 2026</time>
-            <h3>Quest rewards and Centaur body types</h3>
-            <small>Tideborn Origins 0.16.0 · Minecraft 1.21.1 · NeoForge</small>
-          </div>
-          <p>Hold paper and speak to a villager to hear about a commission. Open the journal from your inventory to check the objective or see which jobs you’ve finished. The Stats tab keeps your picked locks, hunts, deaths and spending on record. A chest counts the first time you take something from it.</p>
-          <figure class="entry-media"><a href="images/tideborn-quest-journal.webp"><img src="images/tideborn-quest-journal.webp" width="635" height="414" alt="The Beast Below journal entry shows a defeated minotaur and a 48-crown reward ready to claim." loading="lazy"></a><figcaption><h3>Quest rewards</h3>The hunt is over. Bring paper to a villager to collect the 48 crowns.</figcaption></figure>
-          <p>Horse, Unicorn, Goat, Elk and Donkey Centaurs build up to a gallop. Listen as hooves move from grass onto a wooden bridge. Goats step up higher ledges, elk reach the fastest gallop, and donkeys can sprint farther on the same stamina. The upper body wears your chosen hairstyle, with a separately colored tail below.</p>
-          <figure class="entry-media"><a href="images/tideborn-centaur-bodies.webp"><img src="images/tideborn-centaur-bodies.webp" width="1100" height="850" alt="Horse, Unicorn and Serpent above Goat, Elk and Donkey, each rendered with its player hairstyle." loading="lazy"></a><figcaption><h3>Centaur body types</h3>The six selectable Centaur bodies, rendered in Minecraft.</figcaption></figure>
-        </article></details>
-        <details class="dev-note" id="hearth-and-homeland"><summary>Regional foods and crops</summary><article class="note entry">
-          <div class="entry-head">
-            <time datetime="2026-12-02">Dec 2, 2026</time>
-            <h3>Regional foods and crops</h3>
-            <small>Tideborn Origins 0.15.0 · Minecraft 1.21.1 · NeoForge</small>
-          </div>
-          <p>At an Atlantean kitchen you can learn kelp noodles, buy a sea grape to plant underwater, or find out which dish the cook loves. Hold a bowl when you speak to a villager to see the local menu. Come back with their favorite and crouch to share it.</p>
-          <figure class="entry-media"><a href="images/tideborn-regional-pantry.webp"><img src="images/tideborn-regional-pantry.webp" width="1110" height="925" alt="Thirty-one foods from eight regional kitchens, including crescent-shaped oceanroot, a cut seaweed wrap, moonberry tarts and a Highland iron hotpot." loading="lazy"></a><figcaption><h3>Regional foods and crops</h3>Eight of the ingredients can be planted. Prepared soups return the bowl, and windfall preserve leaves an empty bottle.</figcaption></figure>
-          <p>Your character can grow up in a different culture from their ancestry. An elf raised in the Druins can have a soft spot for hearthbread. A familiar meal gives one minute of extra stamina recovery. Open your inventory and choose Journal to record a name, upbringing and favorite food, and revisit the places, friendships and decisions that followed.</p>
-        </article></details>
-        <details class="dev-note" id="tideborn-glen-herd"><summary>Unicorns and foals</summary><article class="note entry">
-          <div class="entry-head">
-            <time datetime="2026-12-01">Dec 1, 2026</time>
-            <h3>Unicorns and foals</h3>
-            <small>Tideborn Origins 0.14.0 · Minecraft 1.21.1 · NeoForge</small>
-          </div>
-          <p>Look for a blue, lilac, or rose mane in a meadow or flower forest. Glen unicorns are rare. Tame a mare and a stallion the way you would horses, then feed each a golden carrot to raise a foal. Its mane usually takes after one of its parents.</p>
-          <figure class="entry-media"><a href="images/tideborn-glen-herd.webp"><img src="images/tideborn-glen-herd.webp" width="850" height="490" alt="A blue-maned stallion, a lilac-maned foal and a rose-maned mare in Minecraft." loading="lazy"></a><figcaption><h3>Unicorn herd and foal</h3>An adult unicorn drops a calling horn. Play its four notes on open ground to call your nearest tamed horse or unicorn within 64 blocks.</figcaption></figure>
-          <p>In the character journal, open Appearance and choose Dyes. Give your hair, mane, and tail their own colors with the sliders or paste a six-digit hex color. Horse and unicorn Centaurs build into a gallop while sprinting. Serpent Centaurs travel with a wave that runs from hip to tail tip.</p>
-        </article></details>
-        <details class="dev-note" id="tideborn-ferry-crowns"><summary>Ferry Crowns and the coin counter</summary><article class="note entry">
-          <div class="entry-head">
-            <time datetime="2026-12-01">Dec 1, 2026</time>
-            <h3>Ferry Crowns and the coin counter</h3>
-            <small>Tideborn Origins 0.13.0 · Minecraft 1.21.1 · NeoForge</small>
-          </div>
-          <p>Turn a Ferry Crown over in your hand and you can see the little sail on its face. Wayfarer coffers and Beast Lair chests hold loose crowns. Village house chests sometimes hold a leather purse. Untie one to find four to twelve coins inside.</p>
-          <figure class="entry-media"><a href="images/tideborn-crowns.webp"><img src="images/tideborn-crowns.webp" width="740" height="406" alt="The character journal with the carried coin total above the pack slots." loading="lazy"></a><figcaption><h3>Journal coin counter</h3>The coin count sits beneath your HUD portrait and beside Pack in the inventory. Leave a stack in a chest and both totals go down.</figcaption></figure>
-          <p>Bring a sheet of paper to an adult villager to take a bounty. Defeat a minotaur for 48 crowns, or take down three pillagers at an outpost for 30. Bring paper to any adult villager to collect.</p>
-        </article></details>
-        <details class="dev-note" id="tideborn-heritage"><summary>Character appearance and the Beast Lair entrance</summary><article class="note entry">
-          <div class="entry-head">
-            <time datetime="2026-12-01">Dec 1, 2026</time>
-            <h3>Character appearance and the Beast Lair entrance</h3>
-            <small>Tideborn Origins 0.12.0 · Minecraft 1.21.1 · NeoForge</small>
-          </div>
-          <p>What would an Orc with a unicorn’s body look like? In the character journal, pick Centaur and choose your upper heritage and lower body independently. Horse legs carry you up a full block, a unicorn horn lets plain bottled water clear Poison, and a serpent tail gives you quicker turns of speed in the water.</p>
-          <figure class="entry-media"><a href="images/tideborn-creator.webp"><img src="images/tideborn-creator.webp" width="1100" height="670" alt="The character journal showing an Orc with a unicorn body, beside skin, hair and eye color sliders." loading="lazy"></a><figcaption><h3>Character appearance editor</h3>Open <code>/ancestry</code> and choose Appearance. Rotate your character or switch to the face view to see a new eye color, hairstyle or cheek marking up close.</figcaption></figure>
-          <p>In 0.12, a book, a feather and an ink sac made Marr Reed’s <em>Tracks of the Tide Roads</em>. A copy also appeared in the pantry of a newly generated Lair of the Beast. Marr writes about the difference between a Gnome listening for gems and a Goblin listening for copper or iron. You can try either by crouching and using a pickaxe on stone.</p>
-          <figure class="entry-media"><a href="images/tideborn-ferry-cut.webp"><img src="images/tideborn-ferry-cut.webp" width="1100" height="670" alt="A worn gravel path passes a hanging ferry lamp and descends between two stone horns in a spruce forest." loading="lazy"></a><figcaption><h3>Beast Lair entrance</h3>A lamp hangs over the approach to the family’s refuge. Look for this entrance in newly explored terrain.</figcaption></figure>
-          <p>The unicorn’s ability grew from a tapestry at The Met showing a horn lowered to a stream. A Lynx walking over powder snow came from the broad feet of the Canada lynx. Inside the refuge, Marr’s red yarn guides you back to the stairs, a nod to Ariadne’s thread in the Minotaur story. <a href="https://www.metmuseum.org/art/collection/search/467638">The Unicorn Purifies Water</a> · <a href="https://www.fws.gov/species/canada-lynx-lynx-canadensis">Canada lynx</a> · <a href="https://www.theoi.com/Text/ApollodorusE.html">Ariadne’s thread</a></p>
-        </article></details>
-        <details class="dev-note" id="tideborn-lair-of-the-beast"><summary>Lair of the Beast and its Minotaur</summary><article class="note entry">
-          <div class="entry-head">
-            <time datetime="2026-12-01">Dec 1, 2026</time>
-            <h3>Lair of the Beast and its Minotaur</h3>
-            <small>Tideborn Origins 0.11.0 · Minecraft 1.21.1 · NeoForge</small>
-          </div>
-          <p>Look for a timber lintel between two weathered stone pillars in newly explored forests, plains, and hills. A pale line runs across the bricks. The family that built this refuge once marked the high tide on their island home. They kept the custom when they settled in Plain View.</p>
-          <figure class="entry-media"><a href="images/tideborn-lair.webp"><img src="images/tideborn-lair.webp" width="1100" height="670" alt="A horned Minotaur guards a lantern-lit home with a lectern and a treasure coffer." loading="lazy"></a><figcaption><h3>Minotaur in the Lair of the Beast</h3>The keeper shares its home with a smoker, a pantry, and a teal-bound journal written by Tella Reed. The journal could be taken from its lectern in 0.11.</figcaption></figure>
-          <p>Defeat the keeper to earn 60 character XP and its placeable Minotaur Head. The coffer still has a mechanical ward. In 0.11, players used the hooked Rune Pick to open it and recover the Plain View Ferry Rolls, a leather ledger that records the damage to the north bridge in the clerk’s own words. The lore books were retired in 0.19.</p>
-          <p>You can bring the building styles home, too. Cut tuff bricks in a stonecutter for Tide-Marked Bricks. Craft a stripped spruce log with string for Salvaged Ferry Timber, which you can lay across a doorway or stand upright like a pier post.</p>
-          <a class="link" href="images/tideborn-lair-entry.webp">See the entrance and its tide marks</a>
-        </article></details>
-        <details class="dev-note" id="tideborn-wayfarer-wards"><summary>Lockpicking and loot chests</summary><article class="note entry">
-          <div class="entry-head">
-            <time datetime="2026-11-30">Nov 30, 2026</time>
-            <h3>Lockpicking and loot chests</h3>
-            <small>Tideborn Origins 0.10.0 · Minecraft 1.21.1 · NeoForge</small>
-          </div>
-          <p>On the floor of a ruined waystation sits a little teal chest with a curved lid and a brass keyplate. Check the supply barrel for a Rune Pick. Each coffer rolls its treasure the first time you open it. You might come away with a dagger, a handful of emeralds, or something to put on the enchanting table.</p>
-          <figure class="entry-media"><a href="images/tideborn-coffer.webp"><img src="images/tideborn-coffer.webp" width="1100" height="670" alt="Brass bands wrap around the teal planks and arched lid of a Wayfarer’s Coffer." loading="lazy"></a><figcaption><h3>Wayfarer’s loot chest</h3>Waystations appear as you explore fresh terrain. You can also craft the eighteen-slot coffer for your base.</figcaption></figure>
-          <p>Aim your pick around the arc and press Space to turn the seal. A dull click means you’re far off. A higher chime and a longer swing mean you’re getting closer. The resonance meter gives the same clues with the sound off. Misses wear down your pick, and practice makes the sweet spot wider.</p>
-          <figure class="entry-media"><a href="images/tideborn-ward.webp"><img src="images/tideborn-ward.webp" width="1100" height="670" alt="The brass ward dial with its movable pick, resonance meter, and seal markers." loading="lazy"></a><figcaption><h3>Lockpicking dial</h3>You can use the mouse, arrow keys, or A and D to aim. The Turn seal button works in place of Space.</figcaption></figure>
-          <p>Make a Ward Key to lock your own doors and chests. For another way to earn experience, approach an adult villager from behind while crouching, then interact with an empty main hand. A villager whose pocket you emptied takes a Minecraft day to restock. Open the skill journal with J to see both Sneak and Lockpicking.</p>
-          <p>The survival hotbar now shares the character journal’s leather and brass trim. The amber bar above your hotbar tracks enchanting XP. The XP beside your portrait tracks your character level.</p>
-        </article></details>
-        <details class="dev-note" id="tideborn-adventurer-hud"><summary>Player HUD and adventure level</summary><article class="note entry">
-          <div class="entry-head">
-            <time datetime="2026-11-30">Nov 30, 2026</time>
-            <h3>Player HUD and adventure level</h3>
-            <small>Tideborn Origins 0.9.0 · Minecraft 1.21.1 · NeoForge</small>
-          </div>
-          <p>I brought the character journal onto the survival HUD. Its stitched frame holds your portrait, health, stamina, magic reserve and progress to the next character level. Sprinting spends stamina and resting restores it. The blue reserve is for future spells.</p>
-          <p>Mine stone for 2 character XP, ore for 6, or chop a log for 3. Defeating a hostile mob earns 12. The first 40 XP earn a skill point to spend on any eligible technique. Each rank in Mining, Woodcutting or a weapon skill also earns a mark to spend in that skill. Your enchanting levels stay available at the anvil and enchanting table.</p>
-          <figure class="entry-media"><a href="images/tideborn-hud.webp"><img src="images/tideborn-hud-detail.webp" width="600" height="320" alt="The leather HUD shows level 2, 16 health, a partly spent stamina bar and a full magic reserve." loading="lazy"></a><figcaption><h3>Player HUD</h3>Open the full survival screenshot to see the HUD alongside the hotbar and Iron Battle Axe.</figcaption></figure>
-          <p>Craft an Iron Dagger with an iron ingot above a stick to train One-Handed. For a slower, heavier swing, craft the Iron Battle Axe with five ingots and two sticks to train Two-Handed. Press J to see your skill marks and unspent character points.</p>
-          <a class="link" href="images/tideborn-weapons.webp">See the dagger and battle axe up close</a>
-        </article></details>
-        <details class="dev-note" id="tideborn-fieldcraft"><summary>Mining skills and the skill tree</summary><article class="note entry">
-          <div class="entry-head">
-            <time datetime="2026-11-30">Nov 30, 2026</time>
-            <h3>Mining skills and the skill tree</h3>
-            <small>Development build 0.8.0 · Minecraft 1.21.1 · NeoForge</small>
-          </div>
-          <p>I wanted a mining trip to count toward your character’s story. Learn Lamplighter and every fourth coal ore that drops coal supplies two torches. Woodcutters can learn to tuck felled logs straight into their pack while crouching.</p>
-          <p>Swordplay rewards the timing of a fight. After learning Riposte, catch a hostile hit with a shield and swing your sword within three seconds for 25% more damage. Anyone can learn it. The Personal Path page holds the two techniques tied to your own class and subclass.</p>
-          <figure class="entry-media"><a href="images/tideborn-mining.webp"><img src="images/tideborn-mining.webp" width="1100" height="670" alt="The Mining page shows Flint Knapping branching into Lamplighter and Stone Rhythm, then joining at Assayer." loading="lazy"></a><figcaption><h3>Mining skill tree</h3>The two middle techniques can be learned in either order. Learn both to reach Assayer.</figcaption></figure>
-          <p>When you choose an ancestry, class or subclass, the journal describes your choice beneath the preview. Press E in play to equip armor beside your character or craft by hand in the 2×2 grid. The character journal now has no recipe book.</p>
-        </article></details>
-        <details class="dev-note" id="holographic-crafting"><summary>Holographic crafting table and recipe book</summary><article class="note entry">
-          <div class="entry-head">
-            <time datetime="2026-11-30">Nov 30, 2026</time>
-            <h3>Holographic crafting table and recipe book</h3>
-          </div>
-          <p>Right-click the workbench and a blue crafting grid rises above it. Aim at four squares and right-click each with a plank. Then click the little crafting table on the right to take it. A friend standing beside you can add ingredients to the same grid.</p>
-          <figure class="entry-media"><a href="images/holotech/recipe-book.webp" aria-label="Open full-size image of the holographic recipe book"><img src="images/holotech/recipe-book.webp" width="800" height="480" alt="The vanilla recipe book floats to the left of the workbench’s blue crafting grid." loading="lazy"></a><figcaption><h3>Holographic recipe book</h3>Right-click the green book on the hologram. Pick an unlocked recipe on the left to arrange the ingredients you have in the grid on the right.</figcaption></figure>
-          <p>Right-click the workbench again to lower the screen. The last recipe stays on display, so someone walking into your workshop can see what you made and how the ingredients fit together.</p>
-          <a class="link" href="support.html?v=slate-4#feature">Suggest a feature</a>
-        </article></details>
-      </section>
+        </a>
+      </article>
+    </div>
   </main>
   <footer class="footer">
     <div class="wrap footer-inner">

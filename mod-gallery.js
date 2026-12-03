@@ -3,55 +3,39 @@ const controls = gallery.querySelector('.gallery-controls');
 const subject = controls.querySelector('select');
 const stage = gallery.querySelector('.gallery-stage');
 const counter = controls.querySelector('output');
-const groups = {
-  holo: [gallery.querySelector('.door-comparison'), ...gallery.querySelectorAll('.gallery-shot')],
-  tideborn: []
-};
-for (const note of document.querySelectorAll('.dev-note')) {
-  const group = note.id === 'holographic-crafting' ? groups.holo : groups.tideborn;
-  for (const figure of note.querySelectorAll('.entry-media')) {
-    group.push(figure.cloneNode(true));
-  }
+const slides = [...gallery.querySelectorAll('.door-comparison, .gallery-shot')];
+for (const figure of document.querySelectorAll('.dev-note .entry-media')) {
+  slides.push(figure.cloneNode(true));
 }
-gallery.querySelector('.shot-grid').remove();
-const positions = {holo: 0, tideborn: 0};
-let current = 'holo';
-function showSlide() {
-  const slides = groups[current];
-  stage.replaceChildren(slides[positions[current]]);
-  subject.selectedIndex = positions[current];
-  counter.textContent = (positions[current] + 1) + ' / ' + slides.length;
+
+function showSlide(index) {
+  stage.replaceChildren(slides[index]);
+  subject.selectedIndex = index;
+  counter.textContent = (index + 1) + ' / ' + slides.length;
 }
-function selectMod(mod) {
-  current = mod;
-  for (const button of controls.querySelectorAll('[data-mod]')) {
-    button.setAttribute('aria-pressed', String(button.dataset.mod === mod));
-  }
-  subject.replaceChildren(...groups[mod].map((slide, index) => {
-    const title = slide.querySelector('h3').textContent;
+
+if (slides.length) {
+  gallery.querySelector('.shot-grid')?.remove();
+  subject.replaceChildren(...slides.map((slide, index) => {
+    const title = slide.querySelector('h3')?.textContent || slide.querySelector('img').alt;
     return new Option((index + 1) + '. ' + title, String(index));
   }));
-  showSlide();
+  controls.addEventListener('click', event => {
+    const button = event.target.closest('button[data-step]');
+    if (button) showSlide((subject.selectedIndex + Number(button.dataset.step) + slides.length) % slides.length);
+  });
+  subject.addEventListener('change', () => showSlide(subject.selectedIndex));
+  showSlide(0);
+  controls.hidden = false;
 }
-controls.addEventListener('click', event => {
-  const button = event.target.closest('button');
-  if (!button) return;
-  if (button.dataset.mod) selectMod(button.dataset.mod);
-  else {
-    const total = groups[current].length;
-    positions[current] = (positions[current] + Number(button.dataset.step) + total) % total;
-    showSlide();
-  }
-});
-subject.addEventListener('change', () => {
-  positions[current] = subject.selectedIndex;
-  showSlide();
-});
-selectMod('holo');
-controls.hidden = false;
-function openLinkedNote() {
-  const note = document.getElementById(location.hash.slice(1));
-  if (note?.matches('.dev-note')) note.open = true;
+
+function openLinkedUpdate() {
+  const target = document.getElementById(location.hash.slice(1));
+  if (!target?.matches('.dev-note, .roadmap-stop > details')) return;
+  const group = target.closest('.roadmap-group');
+  if (group) group.open = true;
+  target.open = true;
+  target.scrollIntoView({block: 'start'});
 }
-openLinkedNote();
-window.addEventListener('hashchange', openLinkedNote);
+openLinkedUpdate();
+window.addEventListener('hashchange', openLinkedUpdate);
