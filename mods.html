@@ -12,7 +12,7 @@
   <link rel="preload" href="fonts/bricolage-latin.woff2" as="font" type="font/woff2" crossorigin>
   <script src="mod-gallery.js?v=feature-titles" defer></script>
   <script src="motion.js?v=studio-1" defer></script>
-  <link rel="stylesheet" href="style.css?v=mod-gallery-1">
+  <link rel="stylesheet" href="style.css?v=texture-rework">
 </head>
 <body class="page-mods">
   <a class="skip" href="#main">Skip to content</a>
@@ -50,12 +50,12 @@
         <h2 id="roadmap">Mod roadmaps</h2>
         <div class="roadmap-overview" role="group" aria-label="Milestone totals across both mods">
           <div class="roadmap-bar" aria-hidden="true">
-            <span class="bar-added" style="flex: 7"></span>
+            <span class="bar-added" style="flex: 8"></span>
             <span class="bar-active" style="flex: 1"></span>
             <span class="bar-ideas" style="flex: 2"></span>
           </div>
           <ul class="roadmap-legend">
-            <li><i class="bar-added" aria-hidden="true"></i>7 added</li>
+            <li><i class="bar-added" aria-hidden="true"></i>8 added</li>
             <li><i class="bar-active" aria-hidden="true"></i>1 in development</li>
             <li><i class="bar-ideas" aria-hidden="true"></i>2 ideas</li>
           </ul>
@@ -117,12 +117,18 @@
                   <p>Face the Minotaur, search chests for loot, and use lockpicking to open the keeper’s coffer. <a class="link" href="#tideborn-lair-of-the-beast">Explore the lair</a></p>
                 </details>
               </li>
+              <li class="roadmap-stop roadmap-stop--added" id="tideborn-textures">
+                <details open>
+                  <summary><span class="roadmap-status">Added</span><strong>Texture Rework</strong></summary>
+                  <p>Six Centaur coats now match their animal counterparts. The Lockpick, weapons, and lair blocks have new pixel art. Five gems and a rose gold ingot are in the Creative tab. <a class="link" href="#texture-rework">See the animals and release notes</a></p>
+                </details>
+              </li>
               <li class="roadmap-stop roadmap-stop--active" id="tideborn-materials">
                 <details open>
                   <summary><span class="roadmap-status">In development</span><strong>Ores, gems, and alloys</strong></summary>
                   <p><strong>Godsteel</strong> is so rare that some people believe the gods left it behind. The ingot concept has a ruby-red and violet star, with faint gold highlights along its silver and indigo edges.</p>
                   <p><strong>Regional finds.</strong> The Skyfolk build with Cloudstone, and Ash Rock lines the slopes of Ashland Isle. Deep in the Druins, old Dwarven mine workings follow seams of a mineral tentatively called Druinzite.</p>
-                  <p><strong>Gems.</strong> Alongside rubies, we’re developing honey-colored amber, deep blue sapphire, sea-green aquamarine, and opal with flashes of color.</p>
+                  <p><strong>Gems.</strong> Ruby, amber, sapphire, aquamarine, and opal have Creative items. Where players will mine them is still in development.</p>
                   <p><strong>Metals and alloys.</strong> Smiths will work tin, zinc, and silver. Copper and tin make bronze, copper and zinc make brass, and iron and charcoal make steel. The plans also include rose gold and a steel-and-silver alloy tentatively called Silversteel.</p>
                 </details>
               </li>
@@ -202,6 +208,18 @@
       </section>
       <section class="section" aria-labelledby="devlog">
         <h2 id="devlog"><svg class="icon" aria-hidden="true" focusable="false"><use href="icons.svg#book"></use></svg>Development notes</h2>
+        <details class="dev-note" id="texture-rework"><summary>Texture Rework and animal coats</summary><article class="note entry">
+          <div class="entry-head">
+            <time datetime="2026-12-02">Dec 2, 2026</time>
+            <h3>Texture Rework</h3>
+            <small>Tideborn Origins 0.19.0 · Minecraft 1.21.1 · NeoForge</small>
+          </div>
+          <p>The chestnut horse and its Centaur share the same flank markings, and the reed serpent carries the same scales as its playable counterpart. The other pairs are unicorn, goat, elk, and donkey. Try the new Woodland Elk and Reed Serpent spawn eggs in the Tideborn Creative tab.</p>
+          <figure class="entry-media"><a href="images/tideborn-kindred.webp"><img src="images/tideborn-kindred.webp" width="1100" height="1340" alt="Six playable Centaur forms paired with their full animal models in Minecraft." loading="lazy"></a><figcaption><h3>Six coats, seen two ways</h3>Each animal shares its body and coat pattern with the Centaur above it.</figcaption></figure>
+          <p>Ferry timbers now come plain or rope-bound. Look for them beside the tide marks in newly generated Beast Lairs. The Ward Key, Lockpick (formerly Rune Pick), dagger, battle axe, unicorn horn, and Minotaur trophy have new item art. The three lore books have been set aside for now. Existing copies become ordinary books.</p>
+          <p>In Creative, look for ruby, sapphire, aquamarine, amber, opal, and rose gold. Mining and smithing these materials are still on the roadmap.</p>
+          <figure class="entry-media"><a href="images/tideborn-materials.webp"><img src="images/tideborn-materials.webp" width="752" height="166" alt="Pixel art of ruby, sapphire, aquamarine, amber, opal, and the pink rose gold ingot." loading="lazy"></a><figcaption><h3>Gems and rose gold</h3>The pale opal has small flashes of color that you can see against its milky base.</figcaption></figure>
+        </article></details>
         <details class="dev-note" id="trail-companions"><summary>Centaur sneaking and animal companions</summary><article class="note entry">
           <div class="entry-head">
             <time datetime="2026-12-02">Dec 2, 2026</time>
@@ -273,7 +291,7 @@
           </div>
           <p>What would an Orc with a unicorn’s body look like? In the character journal, pick Centaur and choose your upper heritage and lower body independently. Horse legs carry you up a full block, a unicorn horn lets plain bottled water clear Poison, and a serpent tail gives you quicker turns of speed in the water.</p>
           <figure class="entry-media"><a href="images/tideborn-creator.webp"><img src="images/tideborn-creator.webp" width="1100" height="670" alt="The character journal showing an Orc with a unicorn body, beside skin, hair and eye color sliders." loading="lazy"></a><figcaption><h3>Character appearance editor</h3>Open <code>/ancestry</code> and choose Appearance. Rotate your character or switch to the face view to see a new eye color, hairstyle or cheek marking up close.</figcaption></figure>
-          <p>Craft a book, a feather and an ink sac together to read Marr Reed’s <em>Tracks of the Tide Roads</em>. A copy also turns up in the pantry of a newly generated Lair of the Beast. Marr writes about the difference between a Gnome listening for gems and a Goblin listening for copper or iron. You can try either by crouching and using a pickaxe on stone.</p>
+          <p>In 0.12, a book, a feather and an ink sac made Marr Reed’s <em>Tracks of the Tide Roads</em>. A copy also appeared in the pantry of a newly generated Lair of the Beast. Marr writes about the difference between a Gnome listening for gems and a Goblin listening for copper or iron. You can try either by crouching and using a pickaxe on stone.</p>
           <figure class="entry-media"><a href="images/tideborn-ferry-cut.webp"><img src="images/tideborn-ferry-cut.webp" width="1100" height="670" alt="A worn gravel path passes a hanging ferry lamp and descends between two stone horns in a spruce forest." loading="lazy"></a><figcaption><h3>Beast Lair entrance</h3>A lamp hangs over the approach to the family’s refuge. Look for this entrance in newly explored terrain.</figcaption></figure>
           <p>The unicorn’s ability grew from a tapestry at The Met showing a horn lowered to a stream. A Lynx walking over powder snow came from the broad feet of the Canada lynx. Inside the refuge, Marr’s red yarn guides you back to the stairs, a nod to Ariadne’s thread in the Minotaur story. <a href="https://www.metmuseum.org/art/collection/search/467638">The Unicorn Purifies Water</a> · <a href="https://www.fws.gov/species/canada-lynx-lynx-canadensis">Canada lynx</a> · <a href="https://www.theoi.com/Text/ApollodorusE.html">Ariadne’s thread</a></p>
         </article></details>
@@ -284,8 +302,8 @@
             <small>Tideborn Origins 0.11.0 · Minecraft 1.21.1 · NeoForge</small>
           </div>
           <p>Look for a timber lintel between two weathered stone pillars in newly explored forests, plains, and hills. A pale line runs across the bricks. The family that built this refuge once marked the high tide on their island home. They kept the custom when they settled in Plain View.</p>
-          <figure class="entry-media"><a href="images/tideborn-lair.webp"><img src="images/tideborn-lair.webp" width="1100" height="670" alt="A horned Minotaur guards a lantern-lit home with a lectern and a treasure coffer." loading="lazy"></a><figcaption><h3>Minotaur in the Lair of the Beast</h3>The keeper shares its home with a smoker, a pantry, and a teal-bound journal written by Tella Reed. You can take the book from its lectern.</figcaption></figure>
-          <p>Defeat the keeper to earn 60 character XP and its placeable Minotaur Head. The coffer still has a mechanical ward. Take the hooked Rune Pick from the pantry to open it and recover the Plain View Ferry Rolls, a leather ledger that records the damage to the north bridge in the clerk’s own words. On Peaceful, you can read the journal and pick the lock without a fight.</p>
+          <figure class="entry-media"><a href="images/tideborn-lair.webp"><img src="images/tideborn-lair.webp" width="1100" height="670" alt="A horned Minotaur guards a lantern-lit home with a lectern and a treasure coffer." loading="lazy"></a><figcaption><h3>Minotaur in the Lair of the Beast</h3>The keeper shares its home with a smoker, a pantry, and a teal-bound journal written by Tella Reed. The journal could be taken from its lectern in 0.11.</figcaption></figure>
+          <p>Defeat the keeper to earn 60 character XP and its placeable Minotaur Head. The coffer still has a mechanical ward. In 0.11, players used the hooked Rune Pick to open it and recover the Plain View Ferry Rolls, a leather ledger that records the damage to the north bridge in the clerk’s own words. The lore books were retired in 0.19.</p>
           <p>You can bring the building styles home, too. Cut tuff bricks in a stonecutter for Tide-Marked Bricks. Craft a stripped spruce log with string for Salvaged Ferry Timber, which you can lay across a doorway or stand upright like a pier post.</p>
           <a class="link" href="images/tideborn-lair-entry.webp">See the entrance and its tide marks</a>
         </article></details>

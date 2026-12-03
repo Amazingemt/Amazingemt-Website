@@ -269,8 +269,8 @@ nav a[aria-current]::after { content: ""; position: absolute; bottom: .18rem; wi
 .mod-roadmap h3 { margin: 0 0 1.2rem; font-size: 1.4rem; }
 .roadmap-track { list-style: none; margin: 0; padding: 0 0 0 1.65rem; }
 .roadmap-stop { position: relative; color: #a4e7be; }
-.roadmap-stop--active { color: #ffce77; }
-.roadmap-stop--ideas { color: #d7bcff; }
+.roadmap-stop--active { color: #ef995b; }
+.roadmap-stop--ideas { color: #99a7b9; }
 .roadmap-stop + .roadmap-stop { margin-top: .65rem; }
 .roadmap-stop::before { content: ""; position: absolute; top: 1.35rem; left: -1.65rem; width: .65rem; height: .65rem; border: 2px solid currentColor; background: var(--night); border-radius: 50%; }
 .roadmap-stop:not(:last-child)::after { content: ""; position: absolute; top: 2rem; bottom: -2rem; left: -1.36rem; width: 2px; background: currentColor; opacity: .4; }
@@ -288,8 +288,8 @@ nav a[aria-current]::after { content: ""; position: absolute; bottom: .18rem; wi
 .roadmap-overview { max-width: 48rem; margin: 0 0 1.75rem; }
 .roadmap-bar { display: flex; height: .75rem; border-radius: 1rem; overflow: hidden; }
 .bar-added { background: #a4e7be; }
-.bar-active { background: #ffce77; }
-.bar-ideas { background: #d7bcff; }
+.bar-active { background: #ef995b; }
+.bar-ideas { background: #99a7b9; }
 .roadmap-legend { display: flex; flex-wrap: wrap; gap: .35rem 1.15rem; margin: .65rem 0 0; padding: 0; list-style: none; }
 .roadmap-legend li { display: inline-flex; align-items: center; gap: .45rem; font-size: .94rem; }
 .roadmap-legend i { width: .55rem; height: .55rem; border-radius: 50%; }
