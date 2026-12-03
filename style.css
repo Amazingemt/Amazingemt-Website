@@ -284,3 +284,12 @@ nav a[aria-current]::after { content: ""; position: absolute; bottom: .18rem; wi
 .roadmap-status { justify-self: start; border: 1px solid currentColor; padding: .05rem .5rem; border-radius: 1rem; font: 650 .875rem/1.45 var(--mono); }
 .roadmap-stop strong { color: var(--text); font-size: 1rem; }
 .roadmap-stop p { margin: 0; padding: 0 .85rem .85rem; color: var(--muted); }
+
+.roadmap-overview { max-width: 48rem; margin: 0 0 1.75rem; }
+.roadmap-bar { display: flex; height: .75rem; border-radius: 1rem; overflow: hidden; }
+.bar-added { background: #a4e7be; }
+.bar-active { background: #ffce77; }
+.bar-ideas { background: #d7bcff; }
+.roadmap-legend { display: flex; flex-wrap: wrap; gap: .35rem 1.15rem; margin: .65rem 0 0; padding: 0; list-style: none; }
+.roadmap-legend li { display: inline-flex; align-items: center; gap: .45rem; font-size: .94rem; }
+.roadmap-legend i { width: .55rem; height: .55rem; border-radius: 50%; }
