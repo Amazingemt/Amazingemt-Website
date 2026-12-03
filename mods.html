@@ -50,14 +50,14 @@
         <h2 id="roadmap">Mod roadmaps</h2>
         <div class="roadmap-overview" role="group" aria-label="Milestone totals across both mods">
           <div class="roadmap-bar" aria-hidden="true">
-            <span class="bar-added" style="flex: 8"></span>
+            <span class="bar-added" style="flex: 9"></span>
             <span class="bar-active" style="flex: 1"></span>
-            <span class="bar-ideas" style="flex: 3"></span>
+            <span class="bar-ideas" style="flex: 2"></span>
           </div>
           <ul class="roadmap-legend">
-            <li><i class="bar-added" aria-hidden="true"></i>8 added</li>
+            <li><i class="bar-added" aria-hidden="true"></i>9 added</li>
             <li><i class="bar-active" aria-hidden="true"></i>1 in development</li>
-            <li><i class="bar-ideas" aria-hidden="true"></i>3 ideas</li>
+            <li><i class="bar-ideas" aria-hidden="true"></i>2 ideas</li>
           </ul>
         </div>
         <div class="mod-roadmaps">
@@ -124,21 +124,18 @@
                   <p>Craft bronze, brass, steel, rose gold, and Silversteel. Tin, zinc, and silver ingots can turn up in a Wayfarer coffer. The three lore books have been retired. <a class="link" href="#texture-rework">See the textures and recipes</a></p>
                 </details>
               </li>
-              <li class="roadmap-stop roadmap-stop--active" id="tideborn-materials">
+              <li class="roadmap-stop roadmap-stop--added" id="tideborn-materials">
                 <details open>
-                  <summary><span class="roadmap-status">In development</span><strong>Ores, gems, and alloys</strong></summary>
-                  <p><strong>Godsteel</strong> is so rare that some people believe the gods left it behind. The ingot concept has a ruby-red and violet star, with faint gold highlights along its silver and indigo edges.</p>
-                  <p><strong>City stone.</strong> In the Skyfolk Cloud Kingdom, homes and bridges would be built from white Cloudstone. On Ashland Isle, the Ashfolk would quarry dark Ash Rock from the volcano’s slopes to build their city walls and streets.</p>
-                  <p><strong>Emberite.</strong> Ashfolk miners could find this ore in the cooled lava of Ashland Isle. A broken piece would have the honey-orange color of amber, with darker flecks like banked embers. Smiths could use the refined ore in a new alloy ingot. Emberite and Ember are both working names.</p>
-                  <p><strong>Gems and jewelry.</strong> Ruby, amber, sapphire, aquamarine, and opal are available in Creative. Aquamarine would come from Atlantis, where divers could mine blue-green crystals from the seabed around the city. Players could set gems into rings, necklaces, and other jewelry. Gems stay out of alloy recipes.</p>
-                  <p><strong>Ores and equipment.</strong> Players would mine metal ores, refine them into ingots, and forge armor and tools from suitable metals and alloys. Tin, zinc, and silver ingots and five alloy recipes are already playable. Natural deposits are still in development, including a Dwarven mineral in the Druins tentatively called Druinzite.</p>
+                  <summary><span class="roadmap-status">Added</span><strong>Regional ores and gems</strong></summary>
+                  <p>Seven deposits now generate in the Overworld. Mine tin, zinc, and silver for the alloy recipes. Look for ruby in badlands, sapphire in snowy mountains, amber under woodlands, and opal in lush caves. <a class="link" href="#regional-minerals">See the mining guide</a></p>
+                  <p>White Cloudstone and volcanic Ash Rock are building blocks in Creative. Aquamarine veins will come with Atlantis, Emberite veins with Ashland Isle, and Druinzite with the Dwarven Druins. Jewelry and forged equipment are planned uses for these materials.</p>
                 </details>
               </li>
-              <li class="roadmap-stop roadmap-stop--ideas">
-                <details id="tideborn-smithing-and-trade">
-                  <summary><span class="roadmap-status">Ideas</span><strong>Smithing and trade</strong></summary>
+              <li class="roadmap-stop roadmap-stop--active">
+                <details open id="tideborn-smithing-and-trade">
+                  <summary><span class="roadmap-status">In development</span><strong>Smithing and trade</strong></summary>
                   <p>Any character could train Smithing at the forge. Godsteel would be the hardest metal to work. Only a smith at the highest rank could craft with it.</p>
-                  <p>Blacksmith is already an Earlier Life choice in character creation. This update idea also includes reworked weapons and bartering with merchants.</p>
+                  <p>Blacksmith is already an Earlier Life choice in character creation. The planned work also includes reworked weapons and bartering with merchants.</p>
                 </details>
               </li>
               <li class="roadmap-stop roadmap-stop--ideas">
@@ -217,6 +214,19 @@
       </section>
       <section class="section" aria-labelledby="devlog">
         <h2 id="devlog"><svg class="icon" aria-hidden="true" focusable="false"><use href="icons.svg#book"></use></svg>Development notes</h2>
+        <details class="dev-note" id="regional-minerals"><summary>Regional minerals and where to mine them</summary><article class="note entry">
+          <div class="entry-head"><time datetime="2026-12-02">Dec 2, 2026</time><h3>Regional minerals</h3><small>Tideborn Origins 0.20.0 · Minecraft 1.21.1 · NeoForge</small></div>
+          <p>Explore fresh Overworld chunks to find the veins. On an existing save, travel beyond terrain you have already generated. These ranges give the heights where veins start.</p>
+          <ul><li>Tin · plains, rivers, and meadows · Y 12 to 56</li>
+            <li>Zinc · stony shores, windswept hills, and windswept gravelly hills · Y 8 to 72</li>
+            <li>Silver · taiga, snowy taiga, and old-growth pine taiga · Y −52 to −8</li>
+            <li>Ruby · badlands, wooded badlands, and eroded badlands · Y 0 to 48</li>
+            <li>Sapphire · frozen peaks, jagged peaks, and snowy slopes · Y 48 to 144</li>
+            <li>Amber · forest, birch forest, and old-growth birch forest · Y 24 to 64</li>
+            <li>Opal · lush caves · Y −44 to 24</li></ul>
+          <p>A stone pickaxe works for tin, zinc, and amber. Bring an iron pickaxe or better for the rest. Smelt raw metals in a furnace or blast furnace. Gem ores drop gems directly. Fortune increases potential yield and Silk Touch collects the ore block.</p>
+          <figure class="entry-media"><a href="images/tideborn-regional-minerals.webp"><img src="images/tideborn-regional-minerals.webp" alt="Regional ores and the two city stones, labeled in Minecraft." loading="lazy"></a><figcaption><h3>Mineral samples</h3>The Creative tab also holds aquamarine and Emberite ore, Cloudstone, Ash Rock, and a Godsteel ingot for preview.</figcaption></figure>
+        </article></details>
         <details class="dev-note" id="texture-rework"><summary>Texture Rework and animal coats</summary><article class="note entry">
           <div class="entry-head">
             <time datetime="2026-12-02">Dec 2, 2026</time>
