@@ -264,10 +264,23 @@ nav a[aria-current]::after { content: ""; position: absolute; bottom: .18rem; wi
 }
 
 
-.mod-roadmaps { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr)); gap: 1rem; }
-.mod-roadmap { padding: clamp(1.15rem, 3vw, 1.75rem); border: 1px solid var(--surface-edge); border-radius: .7rem; }
-.mod-roadmap h3 { margin: 0 0 1rem; }
-.mod-roadmap dl { margin: 0; }
-.mod-roadmap dt { color: var(--accent); font-weight: 650; }
-.mod-roadmap dd { margin: .2rem 0 0; color: var(--muted); }
-.mod-roadmap dd + dt { margin-top: .9rem; }
+.mod-roadmaps { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 23rem), 1fr)); gap: clamp(1rem, 3vw, 2rem); }
+.mod-roadmap { min-width: 0; padding: clamp(1rem, 2.8vw, 1.65rem); border: 1px solid var(--surface-edge); border-radius: .8rem; background: var(--surface); }
+.mod-roadmap h3 { margin: 0 0 1.2rem; font-size: 1.4rem; }
+.roadmap-track { list-style: none; margin: 0; padding: 0 0 0 1.65rem; }
+.roadmap-stop { position: relative; color: #a4e7be; }
+.roadmap-stop--active { color: #ffce77; }
+.roadmap-stop--ideas { color: #d7bcff; }
+.roadmap-stop + .roadmap-stop { margin-top: .65rem; }
+.roadmap-stop::before { content: ""; position: absolute; top: 1.35rem; left: -1.65rem; width: .65rem; height: .65rem; border: 2px solid currentColor; background: var(--night); border-radius: 50%; }
+.roadmap-stop:not(:last-child)::after { content: ""; position: absolute; top: 2rem; bottom: -2rem; left: -1.36rem; width: 2px; background: currentColor; opacity: .4; }
+.roadmap-stop details { border: 1px solid var(--surface-edge); border-radius: .55rem; background: var(--night); }
+.roadmap-stop details[open] { border-inline-start: 2px solid currentColor; }
+.roadmap-stop summary { list-style: none; position: relative; display: grid; gap: .35rem; padding: .75rem 2.4rem .75rem .85rem; cursor: pointer; }
+.roadmap-stop summary::-webkit-details-marker { display: none; }
+.roadmap-stop summary::after { content: ""; position: absolute; right: 1rem; top: 50%; width: .48rem; height: .48rem; border: solid currentColor; border-width: 0 2px 2px 0; transform: translateY(-65%) rotate(45deg); }
+.roadmap-stop details[open] summary::after { transform: translateY(-30%) rotate(225deg); }
+.roadmap-stop summary:focus-visible { outline: 2px solid currentColor; outline-offset: 2px; border-radius: .4rem; }
+.roadmap-status { justify-self: start; border: 1px solid currentColor; padding: .05rem .5rem; border-radius: 1rem; font: 650 .875rem/1.45 var(--mono); }
+.roadmap-stop strong { color: var(--text); font-size: 1rem; }
+.roadmap-stop p { margin: 0; padding: 0 .85rem .85rem; color: var(--muted); }
