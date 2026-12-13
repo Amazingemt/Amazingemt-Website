@@ -49,8 +49,8 @@
       </header>
       <section class="section" aria-labelledby="roadmap">
         <h2 id="roadmap">Roadmap</h2>
-        <div class="roadmap-overview"><div class="roadmap-bar" aria-hidden="true"><span class="bar-added" style="flex: 7"></span><span class="bar-active" style="flex: 1"></span><span class="bar-ideas" style="flex: 5"></span></div>
-          <ul class="roadmap-legend"><li><i class="bar-added" aria-hidden="true"></i>7 added</li><li><i class="bar-active" aria-hidden="true"></i>1 in development</li><li><i class="bar-ideas" aria-hidden="true"></i>5 ideas</li></ul>
+        <div class="roadmap-overview"><div class="roadmap-bar" aria-hidden="true"><span class="bar-added" style="flex: 7"></span><span class="bar-active" style="flex: 1"></span><span class="bar-ideas" style="flex: 6"></span></div>
+          <ul class="roadmap-legend"><li><i class="bar-added" aria-hidden="true"></i>7 added</li><li><i class="bar-active" aria-hidden="true"></i>1 in development</li><li><i class="bar-ideas" aria-hidden="true"></i>6 ideas</li></ul>
         </div>
         <div class="mod-roadmap" id="tideborn-roadmap">
             <details class="roadmap-group roadmap-group--active" open>
@@ -66,8 +66,14 @@
               </ul>
             </details>
             <details class="roadmap-group roadmap-group--ideas">
-              <summary>Ideas <span class="roadmap-count">5</span></summary>
+              <summary>Ideas <span class="roadmap-count">6</span></summary>
               <ul class="roadmap-track">
+                <li class="roadmap-stop">
+                  <details id="tideborn-trade-secrets">
+                    <summary><strong>Trade secrets</strong></summary>
+                    <p>Dedicated bartering Blacksmiths, specialty shopkeepers (Armorers, Jewelers, Alchemists, and Traveling Peddlers), town and roadside market stalls, haggling and reputation discounts, and regional rare stock paid in Ferry Crowns.</p>
+                  </details>
+                </li>
                 <li class="roadmap-stop">
                   <details id="tideborn-bosses">
                     <summary><strong>Bosses and tiered lairs</strong></summary>
@@ -105,10 +111,10 @@
               <summary>Added <span class="roadmap-count">7</span></summary>
               <ul class="roadmap-track">
                 <li class="roadmap-stop">
-                  <details id="tideborn-smithing-and-trade">
-                    <summary><strong>Smithing and trade</strong></summary>
-                    <p>Remade the vanilla Furnace, Blast Furnace, and Anvil into the Clay Bloomery, Blast Smelter, and Blacksmith’s Anvil with Tideborn RPG interfaces, alongside the Stone Forge, Quenching Trough, Smith’s Field Guide, Smithing skill tree (Rank 8 for Godsteel), and Village Blacksmith bartering in Ferry Crowns.</p>
-                    <p>Includes full Bronze, Steel, Silversteel, and Godsteel weapons, tools, bows, and true 3D sculpted armor sets, overhauled vanilla gear, RPG rarity grades up to Mythic Boss-Grade, angled 3D ores, Cloudstone and Ash Stone bricks, and 12 equippable Gem Rings &amp; Amulets in your Character Journal. <a class="link" href="#smithing-and-trade">See the 0.21.0 update notes</a></p>
+                  <details id="tideborn-smithing-and-forge">
+                    <summary><strong>Smithing and forge</strong></summary>
+                    <p>Remade the vanilla Furnace, Blast Furnace, and Anvil into the Clay Bloomery, Blast Smelter, and Blacksmith’s Anvil with Tideborn RPG interfaces, alongside the Stone Forge, Quenching Trough, Smith’s Field Guide, and Smithing skill tree (Rank 8 for Godsteel).</p>
+                    <p>Includes full Bronze, Steel, Silversteel, and Godsteel weapons, tools, bows, and true 3D sculpted armor sets, overhauled vanilla gear, RPG rarity grades up to Mythic Boss-Grade, geological ores, Cloudstone and Ash Stone bricks, and 12 equippable Gem Rings &amp; Amulets in your Character Journal. <a class="link" href="#smithing-and-forge">See the 0.21.0 update notes</a></p>
                   </details>
                 </li>
                 <li class="roadmap-stop">
@@ -168,7 +174,7 @@
       </section>
       <section class="section" aria-labelledby="devlog">
         <h2 id="devlog">Development notes</h2>
-        <details class="dev-note" id="smithing-and-trade" open><summary>Smithing, 3D armor, armory overhaul, and gem jewelry</summary><article class="note entry">
+        <details class="dev-note" id="smithing-and-forge" open><summary>Smithing and forge: 3D armor, armory overhaul, and gem jewelry</summary><article class="note entry">
           <div class="entry-head"><time datetime="2026-12-12">Dec 12, 2026</time><h3>Smithing, 3D Armor, Armory &amp; Gem Jewelry</h3><small>Tideborn Origins 0.21.0 · Minecraft 1.21.1 · NeoForge</small></div>
           <p>Workstations, ores, weapons, armor, and trade now tie together into a streamlined Skyrim-inspired RPG smithing loop — all built with 100% code-drawn pixel art, block models, and 3D armor geometry.</p>
           <ul><li><strong>Remade Vanilla Workstations &amp; RPG UIs:</strong> Vanilla Furnaces, Blast Furnaces, and Anvils (Intact, Chipped, and Damaged) now appear as waist-height Clay Bloomeries, Iron-Banded Blast Smelters, and Blacksmith’s Anvils with matching Tideborn leather-and-parchment screens.</li>
