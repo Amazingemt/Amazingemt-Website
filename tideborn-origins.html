@@ -49,18 +49,18 @@
       </header>
       <section class="section" aria-labelledby="roadmap">
         <h2 id="roadmap">Roadmap</h2>
-        <div class="roadmap-overview"><div class="roadmap-bar" aria-hidden="true"><span class="bar-added" style="flex: 6"></span><span class="bar-active" style="flex: 1"></span><span class="bar-ideas" style="flex: 5"></span></div>
-          <ul class="roadmap-legend"><li><i class="bar-added" aria-hidden="true"></i>6 added</li><li><i class="bar-active" aria-hidden="true"></i>1 in development</li><li><i class="bar-ideas" aria-hidden="true"></i>5 ideas</li></ul>
+        <div class="roadmap-overview"><div class="roadmap-bar" aria-hidden="true"><span class="bar-added" style="flex: 7"></span><span class="bar-active" style="flex: 1"></span><span class="bar-ideas" style="flex: 5"></span></div>
+          <ul class="roadmap-legend"><li><i class="bar-added" aria-hidden="true"></i>7 added</li><li><i class="bar-active" aria-hidden="true"></i>1 in development</li><li><i class="bar-ideas" aria-hidden="true"></i>5 ideas</li></ul>
         </div>
         <div class="mod-roadmap" id="tideborn-roadmap">
             <details class="roadmap-group roadmap-group--active" open>
               <summary>In development <span class="roadmap-count">1</span></summary>
               <ul class="roadmap-track">
                 <li class="roadmap-stop">
-                  <details id="tideborn-smithing-and-trade">
-                    <summary><strong>Smithing and trade</strong></summary>
-                    <p>Any character could train Smithing at the forge. Godsteel would be the hardest metal to work. Only a smith at the highest rank could craft with it.</p>
-                    <p>Blacksmith is already an Earlier Life choice in character creation. The planned work also includes reworked weapons and bartering with merchants.</p>
+                  <details id="tideborn-wagon-roads">
+                    <summary><strong>Wagon roads and city travel</strong></summary>
+                    <p>Foundational regional City Carriage Quarters, terrain-following wagon roads with wooden signposts and lantern posts, and Skyrim-style fast-travel carriages paid in Ferry Crowns.</p>
+                    <p>Roads will feel alive with regional encounters — patrolling City Guards, traveling Trade Caravans to barter with, road bandits, wolf packs, and regional monsters.</p>
                   </details>
                 </li>
               </ul>
@@ -68,6 +68,12 @@
             <details class="roadmap-group roadmap-group--ideas">
               <summary>Ideas <span class="roadmap-count">5</span></summary>
               <ul class="roadmap-track">
+                <li class="roadmap-stop">
+                  <details id="tideborn-bosses">
+                    <summary><strong>Bosses and tiered lairs</strong></summary>
+                    <p>Challenging multi-tier fantasy bosses across the world — including Dragons, Great Serpents, regional champions, and stronger Minotaur lairs — each guarding Mythic Boss-Grade weapons and relics.</p>
+                  </details>
+                </li>
                 <li class="roadmap-stop">
                   <details id="tideborn-folkhaven">
                     <summary><strong>Folkhaven and Lady Roxana</strong></summary>
@@ -87,13 +93,6 @@
                   </details>
                 </li>
                 <li class="roadmap-stop">
-                  <details id="tideborn-wagon-roads">
-                    <summary><strong>Wagon roads and city travel</strong></summary>
-                    <p>Wagon roads could connect cities, with smaller paths branching toward villages. Wooden signs at forks would point the way, and lantern posts would mark the stops after dark.</p>
-                    <p>At a city stop, you could choose a destination, pay the driver in Ferry Crowns, and climb into the back for the ride. NPC travelers could board wagons and carts too. You could hire a ride home from the stop in the next city.</p>
-                  </details>
-                </li>
-                <li class="roadmap-stop">
                   <details id="tideborn-merfolk">
                     <summary><strong>Merfolk and the swimming tail</strong></summary>
                     <p>An Atlantean from Atlantis could choose a Merfolk form with a fish tail. A checkbox labeled “Use a tail while swimming” would let you swim with fins and regain your legs when you stop swimming, even if you’re still wading. You could walk straight out onto the shore.</p>
@@ -103,8 +102,15 @@
               </ul>
             </details>
             <details class="roadmap-group roadmap-group--added">
-              <summary>Added <span class="roadmap-count">6</span></summary>
+              <summary>Added <span class="roadmap-count">7</span></summary>
               <ul class="roadmap-track">
+                <li class="roadmap-stop">
+                  <details id="tideborn-smithing-and-trade">
+                    <summary><strong>Smithing and trade</strong></summary>
+                    <p>Remade the vanilla Furnace, Blast Furnace, and Anvil into the Clay Bloomery, Blast Smelter, and Blacksmith’s Anvil with Tideborn RPG interfaces, alongside the Stone Forge, Quenching Trough, Smith’s Field Guide, Smithing skill tree (Rank 8 for Godsteel), and Village Blacksmith bartering in Ferry Crowns.</p>
+                    <p>Includes full Bronze, Steel, Silversteel, and Godsteel weapons, tools, bows, and true 3D sculpted armor sets, overhauled vanilla gear, RPG rarity grades up to Mythic Boss-Grade, angled 3D ores, Cloudstone and Ash Stone bricks, and 12 equippable Gem Rings &amp; Amulets in your Character Journal. <a class="link" href="#smithing-and-trade">See the 0.21.0 update notes</a></p>
+                  </details>
+                </li>
                 <li class="roadmap-stop">
                   <details id="tideborn-materials">
                     <summary><strong>Regional ores and gems</strong></summary>
@@ -162,6 +168,21 @@
       </section>
       <section class="section" aria-labelledby="devlog">
         <h2 id="devlog">Development notes</h2>
+        <details class="dev-note" id="smithing-and-trade" open><summary>Smithing, 3D armor, armory overhaul, and gem jewelry</summary><article class="note entry">
+          <div class="entry-head"><time datetime="2026-12-12">Dec 12, 2026</time><h3>Smithing, 3D Armor, Armory &amp; Gem Jewelry</h3><small>Tideborn Origins 0.21.0 · Minecraft 1.21.1 · NeoForge</small></div>
+          <p>Workstations, ores, weapons, armor, and trade now tie together into a streamlined Skyrim-inspired RPG smithing loop — all built with 100% code-drawn pixel art, block models, and 3D armor geometry.</p>
+          <ul><li><strong>Remade Vanilla Workstations &amp; RPG UIs:</strong> Vanilla Furnaces, Blast Furnaces, and Anvils (Intact, Chipped, and Damaged) now appear as waist-height Clay Bloomeries, Iron-Banded Blast Smelters, and Blacksmith’s Anvils with matching Tideborn leather-and-parchment screens.</li>
+            <li><strong>Stone Forge, Tempering &amp; Smithing Skill:</strong> Right-click a 1×1 arched Stone Hearth or 2×2 circular Pit Forge to craft alloys, weapons, tools, bows, armor, and jewelry across 8 category tabs. Temper gear at a Blacksmith’s Anvil across RPG grades (<em>Uncommon → Great → Epic → Legendary → Mythic · Boss-Grade</em>), and reach Smithing Rank 8 to work Legendary Godsteel.</li>
+            <li><strong>Overhauled Vanilla Gear &amp; Full Alloy Armory:</strong> Vanilla swords (now Longswords), axes, pickaxes, shovels, hoes, bows, and metal/chain armor have matching 32px code-drawn art, expanded with Bronze, Steel, Silversteel, and Godsteel tools, Longswords, Greatswords (+0.5 reach), Daggers, Greataxes, armor-crushing Warhammers, and 4 tiered RPG Bows.</li>
+            <li><strong>True 3D Sculpted Medieval Armor:</strong> Bronze, Steel, Silversteel, Godsteel, and vanilla metal armors feature sculpted 3D helmet crests, winged Paladin helms for high tiers, layered pauldrons, raised breastplates, waist buckles, knee poleyns, and armored toe caps — with Centaur, Beastfolk, and Ashfolk ears/horns tucked cleanly beneath helmets.</li>
+            <li><strong>Gem Jewelry &amp; Built-In Journal Slots:</strong> Forge 12 Rings and Amulets from mined Rubies, Sapphires, Aquamarines, Ambers, Opals, Druinzite, and Emberite, then equip them right inside your Character Journal (<code>E</code>) for passive stat boosts and sea/fire wards.</li>
+            <li><strong>3D Angled Ores, Masonry &amp; Village Blacksmiths:</strong> All 10 Tideborn ores now burst out of stone and deepslate as Hytale-style angled 3D crystals and veins. Cloudstone and Ash Rock gain matched brick/stair/slab/wall sets, and Village Blacksmiths offer the <em>First Heat</em> apprenticeship quest, the readable 2-page <em>Smith’s Field Guide</em>, supply sales, and Ferry Crown buybacks.</li></ul>
+          <figure class="entry-media"><a href="images/tideborn-smithy-armory.webp"><img src="images/tideborn-smithy-armory.webp" width="1100" height="670" alt="Five armor stands displaying 3D sculpted Godsteel, Silversteel, Steel, Iron, and Bronze armor sets holding greatswords, warhammers, longswords, and RPG bows." loading="lazy"></a><figcaption><h3>True 3D sculpted armor &amp; alloy armory</h3>Godsteel, Silversteel, Steel, Iron, and Bronze 3D sculpted knight armor sets paired with ore-matched greatswords, warhammers, greataxes, longswords, and tiered bows.</figcaption></figure>
+          <figure class="entry-media"><a href="images/tideborn-smithy-workshop.webp"><img src="images/tideborn-smithy-workshop.webp" width="1100" height="670" alt="A Tideborn smithy featuring the Clay Bloomery, waist-height Stone Forge, Blacksmith's Anvil, and Quenching Trough." loading="lazy"></a><figcaption><h3>Remade smithy workshop</h3>The Clay Bloomery, Stone Forge, Blacksmith’s Anvil, and Quenching Trough proportioned for waist-height crafting.</figcaption></figure>
+          <figure class="entry-media"><a href="images/tideborn-3d-ores.webp"><img src="images/tideborn-3d-ores.webp" width="1100" height="670" alt="All ten Tideborn ores rendered with angled 3D protruding crystal clusters and mineral veins in stone and deepslate." loading="lazy"></a><figcaption><h3>Angled 3D ores</h3>Tin, Zinc, Silver, Ruby, Sapphire, Aquamarine, Amber, Opal, Druinzite, and glowing Emberite protruding in 3D from stone and deepslate.</figcaption></figure>
+          <figure class="entry-media"><a href="images/tideborn-forge-jewelry.webp"><img src="images/tideborn-forge-jewelry.webp" width="1100" height="670" alt="The 8-tab Stone Forge crafting screen displaying Rings and Amulets forged from gems and precious metals." loading="lazy"></a><figcaption><h3>Stone Forge &amp; gem jewelry</h3>Craft alloys, weapons, armor, bows, and 12 gem Rings &amp; Amulets across eight category tabs.</figcaption></figure>
+          <figure class="entry-media"><a href="images/tideborn-journal-jewelry.webp"><img src="images/tideborn-journal-jewelry.webp" width="1100" height="670" alt="The Character Journal showing dedicated gold-trimmed Amulet and Ring slots beside a Bear Knight in 3D Winged Silversteel Armor." loading="lazy"></a><figcaption><h3>Character Journal jewelry slots</h3>Equip an Amulet and a Ring right from your Character Journal (E) for live Max Health, Attack, Mining, Speed, Swim, and Ward bonuses.</figcaption></figure>
+        </article></details>
         <details class="dev-note" id="regional-minerals"><summary>Regional minerals and where to mine them</summary><article class="note entry">
           <div class="entry-head"><time datetime="2026-12-02">Dec 2, 2026</time><h3>Regional minerals</h3><small>Tideborn Origins 0.20.1 · Minecraft 1.21.1 · NeoForge</small></div>
           <p>Explore fresh Overworld chunks to find the veins. On an existing save, travel beyond terrain you have already generated. These ranges give the heights where veins start.</p>
